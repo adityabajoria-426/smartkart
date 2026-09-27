@@ -1,0 +1,24 @@
+.access-gate{min-height:100vh;display:grid;place-items:center;padding:28px;background:radial-gradient(ellipse at top right,#daeaff,transparent 65%),#f4f8fd;color:#315177}
+.access-gate>section{max-width:580px;padding:42px;border:1px solid #d7e3f2;border-radius:22px;background:#fff;box-shadow:0 16px 60px #2b5a9410}
+.access-gate .eyebrow{margin:24px 0 12px;color:#668bb8;letter-spacing:.16em;font-size:12px}
+.access-gate h1{font-size:32px;line-height:1.2;font-weight:600;letter-spacing:-.025em;margin-bottom:16px}
+.access-gate p{line-height:1.7;font-size:15px;color:#607a9c}
+.access-gate>section>div{display:flex;gap:12px;flex-wrap:wrap;margin:27px 0 22px}
+.access-gate small{font-size:12px;color:#7890ac;line-height:1.6;display:block}
+.account-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:stretch}
+.account-card{padding:30px;display:flex;flex-direction:column;align-items:flex-start;gap:14px;overflow-wrap:anywhere}
+.account-symbol{display:grid;place-items:center;width:54px;height:54px;border-radius:15px;background:var(--surface-soft);color:#6e9bd3;margin-bottom:6px}
+.account-card .eyebrow{font-size:11px;letter-spacing:.14em;color:#7192bb;margin:0}
+.account-card h2{font-size:25px;line-height:1.25;font-weight:550;color:var(--foreground);letter-spacing:-.025em}
+.account-card>p:not(.eyebrow){font-size:14px;line-height:1.7;color:var(--muted-foreground)}
+.account-detail{display:flex;align-items:flex-start;gap:12px;width:100%;padding:17px;background:var(--surface-soft);border-radius:10px;margin:8px 0;color:#6e90ba}
+.account-detail svg{flex-shrink:0;margin-top:3px}
+.account-detail p{font-size:13px;line-height:1.7;color:var(--muted-foreground)}
+.account-actions{display:flex;align-items:center;flex-wrap:wrap;gap:18px;margin-top:auto}
+.account-card>small{font-size:12px;line-height:1.7;color:var(--muted-foreground)}
+.account-history{grid-column:1/-1;overflow:hidden}
+.account-history .empty-copy{padding:0 25px 26px;line-height:1.7;color:var(--muted-foreground);font-size:14px}
+.shopping-identity{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--surface-soft);border:1px solid var(--border);border-radius:10px;font-size:12px;color:var(--muted-foreground);margin-bottom:20px}
+.shopping-identity>a{margin-left:auto;white-space:nowrap;color:#4e7fbf;font-weight:550}
+@media(max-width:900px){.account-grid{grid-template-columns:1fr}.account-card{padding:24px}.account-card h2{font-size:23px}}
+@media(max-width:600px){.access-gate{padding:18px}.access-gate>section{padding:28px}.access-gate h1{font-size:27px}.account-card{padding:22px}.shopping-identity{align-items:flex-start;flex-wrap:wrap}.shopping-identity>a{margin-left:0}.account-actions{gap:14px}.account-history .empty-copy{padding:0 18px 22px}}

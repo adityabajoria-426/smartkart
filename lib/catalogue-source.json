@@ -1,0 +1,16 @@
+{
+  "source": "https://www.kaggle.com/datasets/surajjha101/bigbasket-entire-product-list-28k-datapoints",
+  "author": "Suraj Jha",
+  "license": "CC BY-NC-SA 4.0",
+  "sourceRows": 27555,
+  "sampleRows": 480,
+  "downloaded": "2026-09-24",
+  "sourceSha256": "ea16d344c106ae895bea3655a56f6c7cbcf79b1597f3aebf14ce170aaf099d92",
+  "transformations": [
+    "20 short-name products per demo department; prefer familiar Indian brands",
+    "Retain name, brand, category and historical sale_price",
+    "Assign synthetic aisle and shelf numbers; not source dataset fields",
+    "Remove descriptions and ratings"
+  ],
+  "limits": "Non-commercial demo only. Historical prices, not current prices. No inventory claims. Replace with retailer-authorised catalogue before commercial rollout."
+}

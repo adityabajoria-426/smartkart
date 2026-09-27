@@ -1,0 +1,40 @@
+{
+  "project": "SmartKart",
+  "version": "2.2 — catalogue administration and private named lists",
+  "export_date": "2026-09-27",
+  "timezone": "Asia/Kolkata",
+  "source_commit": "f652bca886d66af722ed76f1f0c35a956b42c7de",
+  "application_source": "Application code, schema and migrations match the published source commit. Export-only adjustments remove the original Site ID, add local setup and example identity configuration, and update handoff documentation.",
+  "excluded": [
+    "Git history and credentials",
+    "Original hosted Site identity and access configuration",
+    "Installed dependencies",
+    "Generated builds and caches",
+    "Local and hosted database contents",
+    "Runtime secrets and environment files"
+  ],
+  "verification": {
+    "original_source": "TypeScript, production build, route, account/database, catalogue/list and isolated Worker HTTP checks passed in the source checkout.",
+    "portable_export": {
+      "build": "passed on Linux with the unchanged locked dependency set",
+      "new_local_database": "all three migrations applied successfully",
+      "repeat_local_setup": "passed; no migrations reapplied",
+      "development_start": "server starts with portable mock identity and local example allowlist",
+      "development_sign_in": "HTTP sign-in interaction was not verified; the test shell could not reach the local development server"
+    },
+    "windows_macos": "Commands are cross-platform; not executed on Windows or macOS in this environment."
+  },
+  "repository_preparation": {
+    "date": "2026-09-27",
+    "includes": [
+      "Full software roadmap with acceptance criteria and release gates",
+      "Branded README with earlier v2 dashboard preview",
+      "Private GitHub setup and collaborator guide",
+      "Contribution guide, issue and pull request templates",
+      "GitHub Actions verification workflow and editor conventions",
+      "Third-party attribution notes"
+    ],
+    "application_changes": "None; this revision changes documentation and repository configuration only.",
+    "github_execution": "Repository not created; invitations not sent; workflow not yet run on GitHub."
+  }
+}

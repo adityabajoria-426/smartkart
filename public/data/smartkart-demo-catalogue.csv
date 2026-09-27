@@ -1,0 +1,481 @@
+id,name,brand,category,subcategory,aisle,shelf,referencePrice,sourceIndex,source,locationSource
+bb-12644,Guava,Fresho,Fruits & Vegetables,Fresh Fruits,A01,01,34.0,12644,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-18930,Jamun,Fresho,Fruits & Vegetables,Fresh Fruits,A01,02,79.0,18930,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-14078,Litchi,Fresho,Fruits & Vegetables,Fresh Fruits,A01,03,99.0,14078,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15027,Sapota,Fresho,Fruits & Vegetables,Fresh Fruits,A01,04,34.0,15027,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-22560,Cherry,Fresho,Fruits & Vegetables,Fresh Fruits,A01,01,135.0,22560,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-221,Avocado,Fresho,Fruits & Vegetables,Fresh Fruits,A01,02,105.0,221,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-2946,Mosambi,Fresho,Fruits & Vegetables,Fresh Fruits,A01,03,95.0,2946,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-5408,Soursop,Fresho,Fruits & Vegetables,Fresh Fruits,A01,04,139.0,5408,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10894,Apricots,Fresho,Fruits & Vegetables,Fresh Fruits,A01,01,145.0,10894,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-351,Blueberry,Fresho,Fruits & Vegetables,Fresh Fruits,A01,02,330.0,351,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-7532,Pineapple,Fresho,Fruits & Vegetables,Fresh Fruits,A01,03,27.72,7532,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15292,Sun Melon,Fresho,Fruits & Vegetables,Fresh Fruits,A01,04,34.0,15292,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-20441,Raw Mango,Fresho,Fruits & Vegetables,Fresh Fruits,A01,01,16.0,20441,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-26898,Sugarcane,Fresho,Fruits & Vegetables,Fresh Fruits,A01,02,10.0,26898,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-14549,Fresh Figs,Fresho,Fruits & Vegetables,Fresh Fruits,A01,03,40.0,14549,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-1247,Kesar Mango,Fresho,Fruits & Vegetables,Fresh Fruits,A01,04,115.0,1247,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-13838,Pomegranate,Fresho,Fruits & Vegetables,Fresh Fruits,A01,01,99.0,13838,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-14983,Pomegranate,Fresho,Fruits & Vegetables,Fresh Fruits,A01,02,139.0,14983,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-18081,Pomegranate,Fresho,Fruits & Vegetables,Fresh Fruits,A01,03,189.0,18081,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-132,Banana - Red,Fresho,Fruits & Vegetables,Fresh Fruits,A01,04,39.0,132,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-25145,Yam,Fresho,Fruits & Vegetables,Fresh Vegetables,A02,01,55.0,25145,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-6102,Amla,Fresho,Fruits & Vegetables,Fresh Vegetables,A02,02,40.0,6102,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3080,Leeks,Fresho,Fruits & Vegetables,Fresh Vegetables,A02,03,16.0,3080,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-11011,Onion,Fresho,Fruits & Vegetables,Fresh Vegetables,A02,04,28.71,11011,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-14981,Palak,Fresho,Fruits & Vegetables,Fresh Vegetables,A02,01,25.0,14981,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-11410,Parwal,Fresho,Fruits & Vegetables,Fresh Vegetables,A02,02,76.0,11410,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-20577,Potato,Fresho,Fruits & Vegetables,Fresh Vegetables,A02,03,25.0,20577,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-456,Tapioca,Fresho,Fruits & Vegetables,Fresh Vegetables,A02,04,17.0,456,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-12440,Cabbage,Fresho,Fruits & Vegetables,Fresh Vegetables,A02,01,10.02,12440,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-1042,Broccoli,Fresho,Fruits & Vegetables,Fresh Vegetables,A02,02,39.44,1042,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-14109,Beetroot,Fresho,Fruits & Vegetables,Fresh Vegetables,A02,03,11.88,14109,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-14850,Cucumber,Fresho,Fruits & Vegetables,Fresh Vegetables,A02,04,10.89,14850,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15775,Pak Choi,Fresho,Fruits & Vegetables,Fresh Vegetables,A02,01,25.0,15775,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16563,Coccinia,Fresho,Fruits & Vegetables,Fresh Vegetables,A02,02,25.0,16563,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3050,Asparagus,Fresho,Fruits & Vegetables,Fresh Vegetables,A02,03,84.0,3050,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-6432,Colocasia,Fresho,Fruits & Vegetables,Fresh Vegetables,A02,04,10.89,6432,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16767,Knol Khol,Fresho,Fruits & Vegetables,Fresh Vegetables,A02,01,25.0,16767,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16932,Chow Chow,Fresho,Fruits & Vegetables,Fresh Vegetables,A02,02,16.83,16932,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-19449,Yam - Cut,Fresho,Fruits & Vegetables,Fresh Vegetables,A02,03,30.0,19449,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10610,Betel Leaf,Fresho,Fruits & Vegetables,Fresh Vegetables,A02,04,11.0,10610,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-7340,Lassi,Amul,"Bakery, Cakes & Dairy",Dairy,A03,01,20.0,7340,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-18525,Butter,Britannia,"Bakery, Cakes & Dairy",Dairy,A03,02,261.0,18525,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-6426,Cheezza,Britannia,"Bakery, Cakes & Dairy",Dairy,A03,03,285.0,6426,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-1110,Tru Mango,Amul,"Bakery, Cakes & Dairy",Dairy,A03,04,10.0,1110,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-6686,Amul Khoa,Amul,"Bakery, Cakes & Dairy",Dairy,A03,01,75.0,6686,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-11344,Tru Apple,Amul,"Bakery, Cakes & Dairy",Dairy,A03,02,10.0,11344,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-17039,Duck Eggs,Fresho,"Eggs, Meat & Fish",Eggs,A03,03,545.0,17039,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-5318,Tru Orange,Amul,"Bakery, Cakes & Dairy",Dairy,A03,04,10.0,5318,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-6176,Tru Litchi,Amul,"Bakery, Cakes & Dairy",Dairy,A03,01,10.0,6176,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-18489,Camel Milk,Amul,"Bakery, Cakes & Dairy",Dairy,A03,02,25.0,18489,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-23403,Panchamrit,Amul,"Bakery, Cakes & Dairy",Dairy,A03,03,225.0,23403,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-24659,Sour Cream,Amul,"Bakery, Cakes & Dairy",Dairy,A03,04,60.0,24659,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-400,Kool - Koko,Amul,"Bakery, Cakes & Dairy",Dairy,A03,01,111.0,400,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-9312,Kool - Rose,Amul,"Bakery, Cakes & Dairy",Dairy,A03,02,25.0,9312,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-17104,Pina Colada,Amul,"Bakery, Cakes & Dairy",Dairy,A03,03,35.0,17104,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-372,Kool - Badam,Amul,"Bakery, Cakes & Dairy",Dairy,A03,04,20.0,372,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4160,Cream Cheese,Britannia,"Bakery, Cakes & Dairy",Dairy,A03,01,189.0,4160,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4460,Kool - Kesar,Amul,"Bakery, Cakes & Dairy",Dairy,A03,02,18.0,4460,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-8266,Malai Paneer,Amul,"Bakery, Cakes & Dairy",Dairy,A03,03,71.28,8266,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15863,Cheese Cubes,Britannia,"Bakery, Cakes & Dairy",Dairy,A03,04,125.0,15863,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-13257,Kulcha,Fresho,"Bakery, Cakes & Dairy",Breads & Buns,A04,01,29.0,13257,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16208,Milk Bread,Britannia,"Bakery, Cakes & Dairy",Breads & Buns,A04,02,45.0,16208,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-22613,Atta Bread,Britannia,"Bakery, Cakes & Dairy",Breads & Buns,A04,03,45.0,22613,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-7287,Atta Kulcha,Britannia,"Bakery, Cakes & Dairy",Breads & Buns,A04,04,35.0,7287,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10161,Brown Bread,Britannia,"Bakery, Cakes & Dairy",Breads & Buns,A04,01,45.0,10161,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10280,Sweet Bread,Britannia,"Bakery, Cakes & Dairy",Breads & Buns,A04,02,40.0,10280,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-26012,Fruit Bread,Britannia,"Bakery, Cakes & Dairy",Breads & Buns,A04,03,20.0,26012,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4835,Britannia Pav,Britannia,"Bakery, Cakes & Dairy",Breads & Buns,A04,04,25.0,4835,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-2893,Bake Rusk Toast,Britannia,"Bakery, Cakes & Dairy","Cookies, Rusk & Khari",A04,01,31.68,2893,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-17507,Bake Rusk Toast,Britannia,"Bakery, Cakes & Dairy","Cookies, Rusk & Khari",A04,02,22.28,17507,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3994,Multigrain Bread,Britannia,"Bakery, Cakes & Dairy",Breads & Buns,A04,03,50.0,3994,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-7132,Biscotti - Almond,Fresho Signature,"Bakery, Cakes & Dairy","Cookies, Rusk & Khari",A04,04,109.0,7132,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-25528,Rusk - Real Elaichi,Parle,"Bakery, Cakes & Dairy","Cookies, Rusk & Khari",A04,01,27.2,25528,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-1732,Bread - Healthy Slice,Britannia,"Bakery, Cakes & Dairy",Breads & Buns,A04,02,45.0,1732,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-7539,Cake Rusk - Chocolate,Fresho Signature,"Bakery, Cakes & Dairy","Cookies, Rusk & Khari",A04,03,75.0,7539,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-24264,Danish Butter Cookies,Fresho Signature,"Bakery, Cakes & Dairy","Cookies, Rusk & Khari",A04,04,239.0,24264,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-13041,Bakery Biscuit - Badam,bb Popular,"Bakery, Cakes & Dairy","Cookies, Rusk & Khari",A04,01,145.0,13041,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-13970,Bakery Biscuit - Ajwain,bb Popular,"Bakery, Cakes & Dairy","Cookies, Rusk & Khari",A04,02,145.0,13970,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-21053,Bread - 100% Whole Wheat,Britannia,"Bakery, Cakes & Dairy",Breads & Buns,A04,03,45.0,21053,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-8176,Bakery Biscuit - Fruit Jam,bb Popular,"Bakery, Cakes & Dairy","Cookies, Rusk & Khari",A04,04,145.0,8176,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10955,Aloo Tikki,Amul Happy Treats,Snacks & Branded Foods,Frozen Veggies & Snacks,A05,01,67.5,10955,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-22685,Hash Brown,Amul Happy Treats,Snacks & Branded Foods,Frozen Veggies & Snacks,A05,02,54.9,22685,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3236,Veggie Stix,Amul Happy Treats,Snacks & Branded Foods,Frozen Veggies & Snacks,A05,03,85.5,3236,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4674,French Fries,Amul Happy Treats,Snacks & Branded Foods,Frozen Veggies & Snacks,A05,04,29.7,4674,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16666,French Fries,Amul Happy Treats,Snacks & Branded Foods,Frozen Veggies & Snacks,A05,01,61.2,16666,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-26058,French Fries,Amul Happy Treats,Snacks & Branded Foods,Frozen Veggies & Snacks,A05,02,277.2,26058,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-12132,4 Cheese Pizza,Amul,Snacks & Branded Foods,Frozen Veggies & Snacks,A05,03,110.0,12132,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-23511,Frozen Sweet Corn,Fresho,Snacks & Branded Foods,Frozen Veggies & Snacks,A05,04,129.0,23511,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-26100,Rajbhog Ice Cream,Amul,"Bakery, Cakes & Dairy",Ice Creams & Desserts,A05,01,35.0,26100,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3164,Whole Wheat Parota,iD Fresho,Snacks & Branded Foods,Frozen Veggies & Snacks,A05,02,90.0,3164,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-2000,Vanilla Gold Ice Cream,Amul,"Bakery, Cakes & Dairy",Ice Creams & Desserts,A05,03,199.0,2000,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-6279,Real Ice Cream - Rajbhog,Amul,"Bakery, Cakes & Dairy",Ice Creams & Desserts,A05,04,250.0,6279,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-2394,Ice Cream - Choco Caramel,Amul,"Bakery, Cakes & Dairy",Ice Creams & Desserts,A05,01,200.0,2394,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4807,Orange Salsa Gold Ice Cream,Amul,"Bakery, Cakes & Dairy",Ice Creams & Desserts,A05,02,225.0,4807,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15133,Ice Cream - Caramel Cookies,Amul,"Bakery, Cakes & Dairy",Ice Creams & Desserts,A05,03,200.0,15133,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-24584,Butterscotch Gold Ice Cream,Amul,"Bakery, Cakes & Dairy",Ice Creams & Desserts,A05,04,225.0,24584,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-27296,Chocolate Brownie Ice Cream,Amul,"Bakery, Cakes & Dairy",Ice Creams & Desserts,A05,01,30.0,27296,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-9969,Real Ice Cream - Choco Chips,Amul,"Bakery, Cakes & Dairy",Ice Creams & Desserts,A05,02,200.0,9969,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-17549,King Alphonso Gold Ice Cream,Amul,"Bakery, Cakes & Dairy",Ice Creams & Desserts,A05,03,225.0,17549,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-27500,Fruit N Nut Fantasy Ice Cream,Amul,"Bakery, Cakes & Dairy",Ice Creams & Desserts,A05,04,30.0,27500,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3743,Mutton Bones,Fresho,"Eggs, Meat & Fish",Mutton & Lamb,A06,01,699.0,3743,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-19361,"Fish - Rohu, Head",Fresho,"Eggs, Meat & Fish",Fish & Seafood,A06,02,49.0,19361,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-11485,"Fish - Katla, Head",Fresho,"Eggs, Meat & Fish",Fish & Seafood,A06,03,59.0,11485,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-14801,Frozen Prawns - Small,Fresho,"Eggs, Meat & Fish",Fish & Seafood,A06,04,140.0,14801,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-22331,Frozen Prawns - Large,Fresho,"Eggs, Meat & Fish",Fish & Seafood,A06,01,229.0,22331,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-14454,Frozen Prawns - Medium,Fresho,"Eggs, Meat & Fish",Fish & Seafood,A06,02,115.0,14454,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-821,"Prawns, Peeled & Deveined",Fresho,"Eggs, Meat & Fish",Fish & Seafood,A06,03,405.0,821,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-26968,Basa Fish Fillet - Preservative Free,Fresho,"Eggs, Meat & Fish",Fish & Seafood,A06,04,350.0,26968,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-14460,Frozen Basa Fillet - Preservative Free,Fresho,"Eggs, Meat & Fish",Fish & Seafood,A06,01,198.0,14460,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4796,Malabar Trevally Fish (Medium) - Boneless,Fresho,"Eggs, Meat & Fish",Fish & Seafood,A06,02,1249.0,4796,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-19971,"White Prawns - Medium, Unpeeled, 30-40 pcs",Fresho,"Eggs, Meat & Fish",Fish & Seafood,A06,03,259.0,19971,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-5359,"Tilapia Fish Fillet - Preservative Free, 8-12 pcs",Fresho,"Eggs, Meat & Fish",Fish & Seafood,A06,04,450.0,5359,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-23896,"Tuna Fish - Steak/Slice, Preservative Free, 6-8 pcs",Fresho,"Eggs, Meat & Fish",Fish & Seafood,A06,01,400.0,23896,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4760,"Roopchand Fish - Slice, Preservative Free, 10-14 pcs",Fresho,"Eggs, Meat & Fish",Fish & Seafood,A06,02,185.0,4760,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15610,"Tilapia Fish Whole Cleaned - Preservative Free, 4-6 pcs",Fresho,"Eggs, Meat & Fish",Fish & Seafood,A06,03,59.0,15610,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-20372,"Mackerel Fish - Medium Whole Cleaned, Preservative Free",Fresho,"Eggs, Meat & Fish",Fish & Seafood,A06,04,289.0,20372,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3510,"Seer Fish - Small, Curry Cut, Preservative Free, 8-12 pcs",Fresho,"Eggs, Meat & Fish",Fish & Seafood,A06,01,739.0,3510,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-7644,"Seer Fish Large - Steak/Slice, Preservative Free, 6-8 pcs",Fresho,"Eggs, Meat & Fish",Fish & Seafood,A06,02,764.0,7644,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10926,"Pearl Spot Fish - Medium, Whole, Preservative Free, 3-4 pcs",Fresho,"Eggs, Meat & Fish",Fish & Seafood,A06,03,373.75,10926,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-1587,"Mutton - Mince, Antibiotic Residue-Free, Growth Hormone-Free",Fresho,"Eggs, Meat & Fish",Mutton & Lamb,A06,04,549.0,1587,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15962,Bajra,bb Royal,"Foodgrains, Oil & Masala",Rice & Rice Products,A07,01,50.0,15962,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-9111,Idli Rice,bb Popular,"Foodgrains, Oil & Masala",Rice & Rice Products,A07,02,74.0,9111,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-23638,Idli Rice,bb Royal,"Foodgrains, Oil & Masala",Rice & Rice Products,A07,03,339.0,23638,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4571,Thick Poha,Tata Sampann,"Foodgrains, Oil & Masala",Rice & Rice Products,A07,04,36.63,4571,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-1181,Wheat Sihor,bb Royal,"Foodgrains, Oil & Masala",Rice & Rice Products,A07,01,250.0,1181,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-12065,Broken Rice,bb Royal,"Foodgrains, Oil & Masala",Rice & Rice Products,A07,02,38.0,12065,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-21048,Wheat Lokwan,bb Royal,"Foodgrains, Oil & Masala",Rice & Rice Products,A07,03,233.0,21048,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-7516,Wheat - Whole,bb Royal,"Foodgrains, Oil & Masala",Rice & Rice Products,A07,04,234.0,7516,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-13481,Rice - Baskati,bb Popular,"Foodgrains, Oil & Masala",Rice & Rice Products,A07,01,315.0,13481,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-22206,Wheat Sharbati,bb Royal,"Foodgrains, Oil & Masala",Rice & Rice Products,A07,02,241.0,22206,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-25901,Organic - Poha,bb Royal,"Foodgrains, Oil & Masala",Rice & Rice Products,A07,03,118.0,25901,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-26364,Ponni Raw Rice,bb Royal,"Foodgrains, Oil & Masala",Rice & Rice Products,A07,04,1290.0,26364,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4151,Rice/Akki - Dosa,bb Royal,"Foodgrains, Oil & Masala",Rice & Rice Products,A07,01,216.0,4151,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15424,Jaya Boiled Rice,bb Royal,"Foodgrains, Oil & Masala",Rice & Rice Products,A07,02,227.0,15424,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-20749,Jaya Boiled Rice,bb Royal,"Foodgrains, Oil & Masala",Rice & Rice Products,A07,03,1060.0,20749,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10290,Avalakki - Medium,bb Royal,"Foodgrains, Oil & Masala",Rice & Rice Products,A07,04,49.0,10290,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-13571,"Rice - Ponni, Raw",bb Popular,"Foodgrains, Oil & Masala",Rice & Rice Products,A07,01,492.0,13571,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16141,Red Raw Rice/Akki,bb Popular,"Foodgrains, Oil & Masala",Rice & Rice Products,A07,02,59.0,16141,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-17353,Kurva Boiled Rice,bb Royal,"Foodgrains, Oil & Masala",Rice & Rice Products,A07,03,1203.0,17353,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-18286,Red Raw Rice/Akki,bb Popular,"Foodgrains, Oil & Masala",Rice & Rice Products,A07,04,285.0,18286,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15205,Maida,bb Royal,"Foodgrains, Oil & Masala","Atta, Flours & Sooji",A08,01,58.0,15205,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4529,Puttu Podi,bb Royal,"Foodgrains, Oil & Masala","Atta, Flours & Sooji",A08,02,43.0,4529,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-7076,Soya Flour,bb Royal,"Foodgrains, Oil & Masala","Atta, Flours & Sooji",A08,03,76.0,7076,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-2263,Bajra Flour,bb Royal,"Foodgrains, Oil & Masala","Atta, Flours & Sooji",A08,04,34.0,2263,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-6687,Bansi Sooji,bb Royal,"Foodgrains, Oil & Masala","Atta, Flours & Sooji",A08,01,42.0,6687,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-24876,Rava - Corn,bb Royal,"Foodgrains, Oil & Masala","Atta, Flours & Sooji",A08,02,37.0,24876,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-12921,Idli - Sooji,bb Royal,"Foodgrains, Oil & Masala","Atta, Flours & Sooji",A08,03,80.0,12921,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15419,Rice - Flour,bb Royal,"Foodgrains, Oil & Masala","Atta, Flours & Sooji",A08,04,35.0,15419,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16271,Chiroti Sooji,bb Royal,"Foodgrains, Oil & Masala","Atta, Flours & Sooji",A08,01,48.0,16271,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-22307,Organic - Maida,bb Royal,"Foodgrains, Oil & Masala","Atta, Flours & Sooji",A08,02,94.0,22307,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-2225,Rava - Samba Wheat,bb Royal,"Foodgrains, Oil & Masala","Atta, Flours & Sooji",A08,03,173.0,2225,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3188,Besan/Kadale Hittu,bb Royal,"Foodgrains, Oil & Masala","Atta, Flours & Sooji",A08,04,79.0,3188,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-7439,Roasted Sooji/Rava,bb Royal,"Foodgrains, Oil & Masala","Atta, Flours & Sooji",A08,01,46.0,7439,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-7935,"Corn Flour, Starch",bb Royal,"Foodgrains, Oil & Masala","Atta, Flours & Sooji",A08,02,37.0,7935,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-9949,Besan/Kadale Hittu,bb Popular,"Foodgrains, Oil & Masala","Atta, Flours & Sooji",A08,03,74.0,9949,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15561,Rava - Samba Wheat,bb Royal,"Foodgrains, Oil & Masala","Atta, Flours & Sooji",A08,04,89.0,15561,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-25351,Wheat Broken/Dalia,bb Royal,"Foodgrains, Oil & Masala","Atta, Flours & Sooji",A08,01,52.0,25351,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-6669,Organic - Sooji/Rawa,bb Royal,"Foodgrains, Oil & Masala","Atta, Flours & Sooji",A08,02,69.0,6669,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-23155,Appam/Idiyappam Podi,bb Royal,"Foodgrains, Oil & Masala","Atta, Flours & Sooji",A08,03,49.0,23155,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-17464,Select Atta/Godihittu,Aashirvaad,"Foodgrains, Oil & Masala","Atta, Flours & Sooji",A08,04,248.0,17464,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15936,Quinoa,Himalayan Natives,"Foodgrains, Oil & Masala",Dals & Pulses,A09,01,152.0,15936,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-17448,Mix Dal,bb Royal,"Foodgrains, Oil & Masala",Dals & Pulses,A09,02,147.0,17448,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-23662,Chia Seeds,Himalayan Natives,"Foodgrains, Oil & Masala",Dals & Pulses,A09,03,360.0,23662,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-19135,Moong Whole,Tata Sampann,"Foodgrains, Oil & Masala",Dals & Pulses,A09,04,84.11,19135,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-20283,Soya Chunks,bb Royal,"Foodgrains, Oil & Masala",Dals & Pulses,A09,01,34.0,20283,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-18060,Channa Green,bb Royal,"Foodgrains, Oil & Masala",Dals & Pulses,A09,02,90.0,18060,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-25487,Gundu Mochai,bb Royal,"Foodgrains, Oil & Masala",Dals & Pulses,A09,03,79.0,25487,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-2834,Navaratan Dal,bb Royal,"Foodgrains, Oil & Masala",Dals & Pulses,A09,04,109.0,2834,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-9996,Soya - Chunks,bb Popular,"Foodgrains, Oil & Masala",Dals & Pulses,A09,01,31.0,9996,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-18625,Popcorn Seeds,bb Royal,"Foodgrains, Oil & Masala",Dals & Pulses,A09,02,34.0,18625,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-282,Toor/Arhar Dal,bb Popular,"Foodgrains, Oil & Masala",Dals & Pulses,A09,03,128.0,282,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-21747,Organic - Quinoa,bb Royal,"Foodgrains, Oil & Masala",Dals & Pulses,A09,04,53.0,21747,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-25394,Mini Soya Chunks,bb Royal,"Foodgrains, Oil & Masala",Dals & Pulses,A09,01,37.0,25394,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-6618,Urad Gota - Whole,bb Royal,"Foodgrains, Oil & Masala",Dals & Pulses,A09,02,295.0,6618,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-21547,Natives Chana Dal,Himalayan Natives,"Foodgrains, Oil & Masala",Dals & Pulses,A09,03,84.15,21547,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-27016,Urad Gota - Whole,bb Popular,"Foodgrains, Oil & Masala",Dals & Pulses,A09,04,290.0,27016,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-2382,Roasted Flax Seeds,Himalayan Natives,"Foodgrains, Oil & Masala",Dals & Pulses,A09,01,159.2,2382,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-8031,Green Gram - Whole,Himalayan Natives,"Foodgrains, Oil & Masala",Dals & Pulses,A09,02,102.0,8031,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-14530,Peas/Matar - Green,bb Royal,"Foodgrains, Oil & Masala",Dals & Pulses,A09,03,47.0,14530,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-27155,Organic - Mixed Dal,bb Royal,"Foodgrains, Oil & Masala",Dals & Pulses,A09,04,149.0,27155,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-27415,Pure Ghee,Amul,"Foodgrains, Oil & Masala",Edible Oils & Ghee,A10,01,1000.0,27415,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-8417,Ghee/Tuppa,Amul,"Foodgrains, Oil & Masala",Edible Oils & Ghee,A10,02,2450.0,8417,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-20022,Ghee/Tuppa,Amul,"Foodgrains, Oil & Masala",Edible Oils & Ghee,A10,03,255.0,20022,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-492,Rice Bran Oil,Fortune,"Foodgrains, Oil & Masala",Edible Oils & Ghee,A10,04,173.0,492,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3441,Soya Bean Oil,Fortune,"Foodgrains, Oil & Masala",Edible Oils & Ghee,A10,01,167.0,3441,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-396,Cow Ghee/Tuppa,Himalayan Natives,"Foodgrains, Oil & Masala",Edible Oils & Ghee,A10,02,432.0,396,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-2277,Cow Ghee/Tuppa,Aashirvaad Svasti,"Foodgrains, Oil & Masala",Edible Oils & Ghee,A10,03,134.9,2277,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10177,Cow Ghee/Tuppa,Aashirvaad Svasti,"Foodgrains, Oil & Masala",Edible Oils & Ghee,A10,04,580.0,10177,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-12687,Cow Ghee/Tuppa,Amul,"Foodgrains, Oil & Masala",Edible Oils & Ghee,A10,01,250.0,12687,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15359,Cow Ghee/Tuppa,Amul,"Foodgrains, Oil & Masala",Edible Oils & Ghee,A10,02,486.0,15359,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-17687,Cow Ghee/Tuppa,Himalayan Natives,"Foodgrains, Oil & Masala",Edible Oils & Ghee,A10,03,239.2,17687,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-25811,Cow Ghee/Tuppa,Aashirvaad Svasti,"Foodgrains, Oil & Masala",Edible Oils & Ghee,A10,04,295.0,25811,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-5306,Pure Cow Desi Ghee,Fresho,"Foodgrains, Oil & Masala",Edible Oils & Ghee,A10,01,1092.0,5306,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15391,Xpert Pro Immunity,Fortune,"Foodgrains, Oil & Masala",Edible Oils & Ghee,A10,02,922.0,15391,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-11511,Cow Desi Ghee/Tuppa,Fresho Organic,"Foodgrains, Oil & Masala",Edible Oils & Ghee,A10,03,695.0,11511,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16274,Yak Ghee/Tuppa - A2,Himalayan Natives,"Foodgrains, Oil & Masala",Edible Oils & Ghee,A10,04,1125.0,16274,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-24952,Yak Ghee/Tuppa - A2,Himalayan Natives,"Foodgrains, Oil & Masala",Edible Oils & Ghee,A10,01,629.1,24952,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3840,Refined Oil - Rice Bran,Fortune,"Foodgrains, Oil & Masala",Edible Oils & Ghee,A10,02,909.0,3840,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-17766,Cow Ghee/Tuppa - A2 Gir,Himalayan Natives,"Foodgrains, Oil & Masala",Edible Oils & Ghee,A10,03,828.0,17766,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10885,High Aroma Cow Ghee/Tuppa,Amul,"Foodgrains, Oil & Masala",Edible Oils & Ghee,A10,04,262.0,10885,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-20267,Gum,bb Royal,"Foodgrains, Oil & Masala",Masalas & Spices,A11,01,55.0,20267,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-24592,Chat Masala,bb Royal,"Foodgrains, Oil & Masala",Masalas & Spices,A11,02,18.0,24592,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-36,Dhania - Dal,bb Royal,"Foodgrains, Oil & Masala",Masalas & Spices,A11,03,98.0,36,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-6016,Mace/Javitri,bb Royal,"Foodgrains, Oil & Masala",Masalas & Spices,A11,04,190.0,6016,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-12847,Cooking Soda,bb Royal,"Foodgrains, Oil & Masala",Masalas & Spices,A11,01,38.0,12847,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15310,Garam Masala,bb Royal,"Foodgrains, Oil & Masala",Masalas & Spices,A11,02,36.0,15310,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-21788,Garlic Paste,bb Royal,"Foodgrains, Oil & Masala",Masalas & Spices,A11,03,27.0,21788,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-697,Channa Masala,bb Royal,"Foodgrains, Oil & Masala",Masalas & Spices,A11,04,21.0,697,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-1872,Sambar Masala,bb Royal,"Foodgrains, Oil & Masala",Masalas & Spices,A11,01,18.0,1872,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3618,Sambar Masala,Aashirvaad,"Foodgrains, Oil & Masala",Masalas & Spices,A11,02,31.0,3618,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3669,Paneer Masala,Aashirvaad,"Foodgrains, Oil & Masala",Masalas & Spices,A11,03,40.0,3669,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-6668,Paneer Masala,bb Royal,"Foodgrains, Oil & Masala",Masalas & Spices,A11,04,18.0,6668,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10148,Saffron/Kesar,bb Royal,"Foodgrains, Oil & Masala",Masalas & Spices,A11,01,315.0,10148,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10156,Chicken Stock,MAGGI,"Foodgrains, Oil & Masala",Masalas & Spices,A11,02,950.0,10156,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-11364,Masala - Meat,Tata Sampann,"Foodgrains, Oil & Masala",Masalas & Spices,A11,03,28.5,11364,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15825,Marathi Moggu,bb Royal,"Foodgrains, Oil & Masala",Masalas & Spices,A11,04,52.0,15825,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-17866,Phool Makhana,bb Popular,"Foodgrains, Oil & Masala",Masalas & Spices,A11,01,135.0,17866,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-24763,Phool Makhana,bb Royal,"Foodgrains, Oil & Masala",Masalas & Spices,A11,02,145.0,24763,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-7297,Cassia - Split,bb Popular,"Foodgrains, Oil & Masala",Masalas & Spices,A11,03,31.0,7297,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-13047,Cloves/Lavanga,bb Royal,"Foodgrains, Oil & Masala",Masalas & Spices,A11,04,119.4,13047,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10823,Sugar,bb Popular,"Foodgrains, Oil & Masala","Salt, Sugar & Jaggery",A12,01,202.95,10823,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-25080,Iodized,Tata Salt,"Foodgrains, Oil & Masala","Salt, Sugar & Jaggery",A12,02,18.0,25080,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-20797,Jaggery Bucket,bb Royal,"Foodgrains, Oil & Masala","Salt, Sugar & Jaggery",A12,03,40.0,20797,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-27176,Rock Salt/Uppu,Tata Salt,"Foodgrains, Oil & Masala","Salt, Sugar & Jaggery",A12,04,90.0,27176,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-24920,Black Salt/Uppu,Tata Salt,"Foodgrains, Oil & Masala","Salt, Sugar & Jaggery",A12,01,35.0,24920,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-13396,Salt/Uppu - Iodised,Aashirvaad,"Foodgrains, Oil & Masala","Salt, Sugar & Jaggery",A12,02,9.9,13396,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-26578,Jaggery/Bella Round,bb Royal,"Foodgrains, Oil & Masala","Salt, Sugar & Jaggery",A12,03,62.0,26578,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3498,Pink Salt/Uppu Powder,Himalayan Natives,"Foodgrains, Oil & Masala","Salt, Sugar & Jaggery",A12,04,74.25,3498,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-11297,Salt/Uppu - Proactive,Aashirvaad,"Foodgrains, Oil & Masala","Salt, Sugar & Jaggery",A12,01,20.0,11297,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-13954,Jaggery/Bella - Cubes,bb Royal,"Foodgrains, Oil & Masala","Salt, Sugar & Jaggery",A12,02,52.0,13954,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16536,Multifloral Raw Honey,Himalayan Natives,"Foodgrains, Oil & Masala","Salt, Sugar & Jaggery",A12,03,165.0,16536,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-20959,Multifloral Raw Honey,Himalayan Natives,"Foodgrains, Oil & Masala","Salt, Sugar & Jaggery",A12,04,299.25,20959,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-22630,Pink Salt/Uppu Powder,Himalayan Natives,"Foodgrains, Oil & Masala","Salt, Sugar & Jaggery",A12,01,149.25,22630,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-24227,Pink Salt/Uppu Powder,Himalayan Natives,"Foodgrains, Oil & Masala","Salt, Sugar & Jaggery",A12,02,299.25,24227,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4063,Black Salt/Uppu Powder,Himalayan Natives,"Foodgrains, Oil & Masala","Salt, Sugar & Jaggery",A12,03,74.25,4063,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4856,Organic - Jaggery/Bella,bb Royal,"Foodgrains, Oil & Masala","Salt, Sugar & Jaggery",A12,04,77.0,4856,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-6475,Pink Salt/Uppu Granules,Himalayan Natives,"Foodgrains, Oil & Masala","Salt, Sugar & Jaggery",A12,01,74.25,6475,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-6666,Pink Salt/Uppu Granules,Himalayan Natives,"Foodgrains, Oil & Masala","Salt, Sugar & Jaggery",A12,02,141.75,6666,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-14521,Organic - Sugar/Sakkare,bb Royal,"Foodgrains, Oil & Masala","Salt, Sugar & Jaggery",A12,03,119.0,14521,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16269,Pink Salt/Uppu Granules,Himalayan Natives,"Foodgrains, Oil & Masala","Salt, Sugar & Jaggery",A12,04,276.75,16269,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4591,Hot & Sweet Chilli,Lays,Snacks & Branded Foods,Snacks & Namkeen,A13,01,10.0,4591,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-26862,Wafers - Piri Piri,Parle,Snacks & Branded Foods,Snacks & Namkeen,A13,02,20.1,26862,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-5193,Wafers - Aloo Chaat,Parle,Snacks & Branded Foods,Snacks & Namkeen,A13,03,20.1,5193,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-14377,Namkeen - Moong Dal,Parle,Snacks & Branded Foods,Snacks & Namkeen,A13,04,48.0,14377,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-11472,Namkeen - Aloo Bujia,Parle,Snacks & Branded Foods,Snacks & Namkeen,A13,01,43.0,11472,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-5028,Cuppa Noodles - Masala,MAGGI,Snacks & Branded Foods,Snacks & Namkeen,A13,02,45.0,5028,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-9466,Cuppa Noodles - Chilli Chow,MAGGI,Snacks & Branded Foods,Snacks & Namkeen,A13,03,45.0,9466,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-11885,Potato Crisps - Classic Salted,Parle,Snacks & Branded Foods,Snacks & Namkeen,A13,04,20.1,11885,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-6307,Potato Crisps - Cream 'N' Onion,Parle,Snacks & Branded Foods,Snacks & Namkeen,A13,01,10.0,6307,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10206,Potato Chips - Indias Magic Masala,Lays,Snacks & Branded Foods,Snacks & Namkeen,A13,02,144.49,10206,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-20537,Potato Chips - Spanish Tomato Tango,Lays,Snacks & Branded Foods,Snacks & Namkeen,A13,03,20.0,20537,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16763,Potato Chips - Simple Classic Salted,Lays,Snacks & Branded Foods,Snacks & Namkeen,A13,04,20.0,16763,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-9497,Ready to Cook & Serve - Cheese Poppons,Amul Happy Treats,Snacks & Branded Foods,Snacks & Namkeen,A13,01,150.0,9497,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-12155,Ready to Cook & Serve - Masti Dahi Tikki,Amul Happy Treats,Snacks & Branded Foods,Snacks & Namkeen,A13,02,120.0,12155,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-22297,Potato Chips - Calm Cream & Onion Flavour,Lays,Snacks & Branded Foods,Snacks & Namkeen,A13,03,10.0,22297,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3127,Ready to Cook & Serve - Cheese Onion Pockets,Amul Happy Treats,Snacks & Branded Foods,Snacks & Namkeen,A13,04,125.0,3127,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-5604,Ready to Cook & Serve - Masala Paneer Nuggets,Amul Happy Treats,Snacks & Branded Foods,Snacks & Namkeen,A13,01,150.0,5604,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-18317,Potato Chips - American Style Cream & Onion Flavour,Lays,Snacks & Branded Foods,Snacks & Namkeen,A13,02,85.0,18317,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-5002,Oats,Saffola,Snacks & Branded Foods,Snacks & Namkeen,A13,03,205.0,5002,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-12476,Ompudi,BGR,Snacks & Branded Foods,Snacks & Namkeen,A13,04,55.0,12476,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-5142,Monaco,Parle,Snacks & Branded Foods,Biscuits & Cookies,A14,01,180.0,5142,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-25029,Jeera Cookies,bb Popular,Snacks & Branded Foods,Biscuits & Cookies,A14,02,145.0,25029,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16216,Marie Biscuits,Parle,Snacks & Branded Foods,Biscuits & Cookies,A14,03,20.1,16216,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16575,Butter Cookies,Amul,Snacks & Branded Foods,Biscuits & Cookies,A14,04,10.0,16575,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-2941,Kitkat 2 Fingers,Nestle,Snacks & Branded Foods,Biscuits & Cookies,A14,01,15.0,2941,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-11686,Monaco Cheesling,Parle,Snacks & Branded Foods,Biscuits & Cookies,A14,02,102.0,11686,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-9350,Top Spin Crackers,Parle,Snacks & Branded Foods,Biscuits & Cookies,A14,03,10.0,9350,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3871,Krackjack Biscuits,Parle,Snacks & Branded Foods,Biscuits & Cookies,A14,04,28.0,3871,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-9482,50-50 Maska Chaska,Britannia,Snacks & Branded Foods,Biscuits & Cookies,A14,01,63.75,9482,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4320,Marie Gold Biscuits,Britannia,Snacks & Branded Foods,Biscuits & Cookies,A14,02,102.0,4320,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-8614,20-20 Nice Biscuits,Parle,Snacks & Branded Foods,Biscuits & Cookies,A14,03,25.0,8614,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-17416,Milk Bikis Biscuits,Britannia,Snacks & Branded Foods,Biscuits & Cookies,A14,04,60.0,17416,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-19121,Milk Bikis Biscuits,Britannia,Snacks & Branded Foods,Biscuits & Cookies,A14,01,57.0,19121,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-12972,Tiger Krunch Biscuits,Britannia,Snacks & Branded Foods,Biscuits & Cookies,A14,02,50.0,12972,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-21662,Biscuits - Marie Gold,Britannia,Snacks & Branded Foods,Biscuits & Cookies,A14,03,53.46,21662,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-26769,Hide & Seek Chocolate,Parle,Snacks & Branded Foods,Biscuits & Cookies,A14,04,53.46,26769,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16595,Jim Jam Cream Biscuits,Britannia,Snacks & Branded Foods,Biscuits & Cookies,A14,01,100.0,16595,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-22886,Good Day - Nuts Cookie,Britannia,Snacks & Branded Foods,Biscuits & Cookies,A14,02,57.0,22886,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-245,Sixer Biscuits - Salted,Parle,Snacks & Branded Foods,Biscuits & Cookies,A14,03,60.0,245,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-303,Hide & Seek Choco Rolls,Parle,Snacks & Branded Foods,Biscuits & Cookies,A14,04,37.5,303,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-2086,Oats,Kelloggs,Snacks & Branded Foods,Breakfast Cereals,A15,01,260.0,2086,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-17794,Oats,bb Royal,Snacks & Branded Foods,Breakfast Cereals,A15,02,108.3,17794,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-17263,Chocos,Kelloggs,Snacks & Branded Foods,Breakfast Cereals,A15,03,390.0,17263,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-23689,Chocos,bb Royal,Snacks & Branded Foods,Breakfast Cereals,A15,04,99.0,23689,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4097,Special K,Kelloggs,Snacks & Branded Foods,Breakfast Cereals,A15,01,210.0,4097,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-8460,Corn Flakes,Kelloggs,Snacks & Branded Foods,Breakfast Cereals,A15,02,95.0,8460,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10228,Corn Flakes,Kelloggs,Snacks & Branded Foods,Breakfast Cereals,A15,03,270.0,10228,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-18804,Corn Flakes,Kelloggs,Snacks & Branded Foods,Breakfast Cereals,A15,04,20.0,18804,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-22280,Chocos Ragi,Kelloggs,Snacks & Branded Foods,Breakfast Cereals,A15,01,180.0,22280,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-22368,Chocos Duet,Kelloggs,Snacks & Branded Foods,Breakfast Cereals,A15,02,180.0,22368,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-26825,Chocos Webs,Kelloggs,Snacks & Branded Foods,Breakfast Cereals,A15,03,170.0,26825,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-26878,Chocos Corn Flakes,Kelloggs,Snacks & Branded Foods,Breakfast Cereals,A15,04,20.0,26878,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-6793,Chocos Moon & Stars,Kelloggs,Snacks & Branded Foods,Breakfast Cereals,A15,01,310.0,6793,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16103,Corn Flakes Classic,bb Royal,Snacks & Branded Foods,Breakfast Cereals,A15,02,189.0,16103,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-22145,Heart to Heart Oats,Kelloggs,Snacks & Branded Foods,Breakfast Cereals,A15,03,195.0,22145,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-27487,Chocos Magic Hearts,Kelloggs,Snacks & Branded Foods,Breakfast Cereals,A15,04,185.0,27487,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10970,Chocos Crunchy Bites,Kelloggs,Snacks & Branded Foods,Breakfast Cereals,A15,01,10.0,10970,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-13890,Chocos Crunchy Bites,Kelloggs,Snacks & Branded Foods,Breakfast Cereals,A15,02,180.0,13890,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-25332,Chocos Chhota Laddoo,Kelloggs,Snacks & Branded Foods,Breakfast Cereals,A15,03,190.0,25332,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-11285,Chocos - Magic Hearts,Kelloggs,Snacks & Branded Foods,Breakfast Cereals,A15,04,10.0,11285,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3763,Tea,Tata Tea Premium,Beverages,Tea,A16,01,600.0,3763,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-11929,Tea,Tata Tea Kanan Devan,Beverages,Tea,A16,02,132.0,11929,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-18788,Tea,Tata Tea Gold,Beverages,Tea,A16,03,495.0,18788,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-26486,Tea,Tata Tea Gemini,Beverages,Tea,A16,04,229.5,26486,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-23823,Premium,Tata Tea,Beverages,Tea,A16,01,442.0,23823,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3144,Dust Tea,Tata Tea Agni,Beverages,Tea,A16,02,150.0,3144,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-11974,Care Tea,Tata Tea Gold,Beverages,Tea,A16,03,222.0,11974,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-17497,Leaf Tea,Tata Tea Premium,Beverages,Tea,A16,04,218.0,17497,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-19523,Leaf Tea,Tata Tea Agni,Beverages,Tea,A16,01,320.0,19523,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3367,Grand Coffee,Tata Coffee,Beverages,Coffee,A16,02,83.2,3367,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4747,Tea - Strong,Tata Tea Kanan Devan,Beverages,Tea,A16,03,272.7,4747,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-12115,Tea - Classic,Tata Tea Kanan Devan,Beverages,Tea,A16,04,262.8,12115,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-18499,Tea - Teaveda,Tata Tea,Beverages,Tea,A16,01,125.0,18499,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4644,Coffee - Grand,Tata Coffee,Beverages,Coffee,A16,02,49.2,4644,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3838,Tea - Gold Dust,Tata Tea Chakra,Beverages,Tea,A16,03,309.4,3838,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3879,Tea - Gold Dust,Tata Tea Chakra,Beverages,Tea,A16,04,182.0,3879,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-579,Quick Chai Masala,Tata Tea,Beverages,Tea,A16,01,109.2,579,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-13433,Tea - Golden Leaf,Tata Tea Kanan Devan,Beverages,Tea,A16,02,220.0,13433,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-14961,Grand Filter Coffee,Tata Coffee,Beverages,Coffee,A16,03,161.5,14961,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-21910,Chakra Gold Activ+ Tea,Tata Tea,Beverages,Tea,A16,04,60.0,21910,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16865,Water Plus,Tata,Beverages,Water,A17,01,16.0,16865,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15961,Sparkling Water,Himalayan,Beverages,Water,A17,02,198.0,15961,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-25479,Natural Mineral Water,Himalayan,Beverages,Water,A17,03,55.25,25479,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10311,Haldi Doodh Mix With Ashwagandha & Mulethi,Tata Sampann,Beverages,Fruit Juices & Drinks,A17,04,125.0,10311,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3793,Haldi Doodh Mix With Cardamom & Black Pepper,Tata Sampann,Beverages,Fruit Juices & Drinks,A17,01,85.0,3793,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-18580,Thandai,Gulabs,Beverages,Fruit Juices & Drinks,A17,02,375.0,18580,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-12402,Thums Up,Thums Up,Beverages,Energy & Soft Drinks,A17,03,160.0,12402,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-21797,Swag Can,Pepsi,Beverages,Energy & Soft Drinks,A17,04,145.8,21797,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-2452,Glucose D,Moti's,Beverages,Energy & Soft Drinks,A17,01,49.0,2452,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-9940,Amla Plus,Dabur,Beverages,Fruit Juices & Drinks,A17,02,20.0,9940,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-22135,Coke Zero,Coca-Cola,Beverages,Energy & Soft Drinks,A17,03,149.0,22135,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-24980,Glucose D,Moti's,Beverages,Energy & Soft Drinks,A17,04,20.0,24980,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-379,Amla Juice,Patanjali,Beverages,Fruit Juices & Drinks,A17,01,220.0,379,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-1350,Smartwater,Glaceau,Beverages,Water,A17,02,300.0,1350,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-2209,Soft Drink,Mountain Dew,Beverages,Energy & Soft Drinks,A17,03,145.8,2209,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3288,Soft Drink,Coca-Cola,Beverages,Energy & Soft Drinks,A17,04,210.0,3288,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4584,Soft Drink,Pepsi,Beverages,Energy & Soft Drinks,A17,01,90.0,4584,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-5447,Soft Drink,Mirinda,Beverages,Energy & Soft Drinks,A17,02,64.03,5447,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-8336,Soft Drink,Pepsi,Beverages,Energy & Soft Drinks,A17,03,35.2,8336,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-9430,Soft Drink,Coca-Cola,Beverages,Energy & Soft Drinks,A17,04,160.0,9430,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4204,Vermicelli,bb Royal,Snacks & Branded Foods,"Noodle, Pasta, Vermicelli",A18,01,70.0,4204,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4988,100% Pure Honey,bb Royal,Snacks & Branded Foods,"Spreads, Sauces, Ketchup",A18,02,499.0,4988,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-23385,100% Pure Honey,bb Royal,Snacks & Branded Foods,"Spreads, Sauces, Ketchup",A18,03,280.0,23385,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-11499,Rich Tomato Ketchup,MAGGI,Snacks & Branded Foods,"Spreads, Sauces, Ketchup",A18,04,135.0,11499,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-22060,Organic Jamun Honey,bb Royal,Snacks & Branded Foods,"Spreads, Sauces, Ketchup",A18,01,548.0,22060,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-8501,Cheese Sauce - Pizza,Amul,Snacks & Branded Foods,"Spreads, Sauces, Ketchup",A18,02,70.0,8501,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-7803,Cuppa Noodles - Masala,MAGGI,Snacks & Branded Foods,"Noodle, Pasta, Vermicelli",A18,03,45.0,7803,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-8747,Cheese Macaroni Pazzta,MAGGI,Snacks & Branded Foods,"Noodle, Pasta, Vermicelli",A18,04,23.0,8747,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-26057,Organic  Kashmir Honey,bb Royal,Snacks & Branded Foods,"Spreads, Sauces, Ketchup",A18,01,548.0,26057,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-12849,2-Minute Noodles Masala,MAGGI,Snacks & Branded Foods,"Noodle, Pasta, Vermicelli",A18,02,132.0,12849,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-18006,Peanut Spread - Crunchy,Amul,Snacks & Branded Foods,"Spreads, Sauces, Ketchup",A18,03,130.0,18006,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-1715,Masala Noodles - Special,MAGGI,Snacks & Branded Foods,"Noodle, Pasta, Vermicelli",A18,04,84.66,1715,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10421,2 Minute Chicken Noodles,MAGGI,Snacks & Branded Foods,"Noodle, Pasta, Vermicelli",A18,01,58.0,10421,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-17900,Organic - Wild Forest Honey,bb Royal,Snacks & Branded Foods,"Spreads, Sauces, Ketchup",A18,02,548.0,17900,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-24455,Cuppa Noodles - Chilli Chow,MAGGI,Snacks & Branded Foods,"Noodle, Pasta, Vermicelli",A18,03,45.0,24455,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-7004,Hot & Sweet Tomato Chilli Sauce,MAGGI,Snacks & Branded Foods,"Spreads, Sauces, Ketchup",A18,04,110.0,7004,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15520,Masala 2 Minute Instant Noodles,MAGGI,Snacks & Branded Foods,"Noodle, Pasta, Vermicelli",A18,01,22.8,15520,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3506,Tomato Sauce - No Onion No Garlic,MAGGI,Snacks & Branded Foods,"Spreads, Sauces, Ketchup",A18,02,105.0,3506,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-18844,2-Minute Instant Noodles - Masala,MAGGI,Snacks & Branded Foods,"Noodle, Pasta, Vermicelli",A18,03,60.39,18844,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-22706,Nutrilicious Pazzta - Tomato Twist,MAGGI,Snacks & Branded Foods,"Noodle, Pasta, Vermicelli",A18,04,100.0,22706,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-8755,Cool Soap,Dettol,Beauty & Hygiene,Bath & Hand Wash,A19,01,219.0,8755,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-13723,Cool Soap,Dettol,Beauty & Hygiene,Bath & Hand Wash,A19,02,105.0,13723,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-2191,Dental Cream,Himalaya,Beauty & Hygiene,Oral Care,A19,03,79.2,2191,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-18398,Original Soap,Dettol,Beauty & Hygiene,Bath & Hand Wash,A19,04,140.0,18398,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-24476,Original Soap,Dettol,Beauty & Hygiene,Bath & Hand Wash,A19,01,219.0,24476,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-9176,Moms Tulsi Soap,Dettol,Beauty & Hygiene,Bath & Hand Wash,A19,02,175.5,9176,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-11492,Toothbrush - Neo,Colgate,Beauty & Hygiene,Oral Care,A19,03,99.0,11492,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3646,Moms Jasmine Soap,Dettol,Beauty & Hygiene,Bath & Hand Wash,A19,04,175.5,3646,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4587,Magik for Kids 5+,Colgate,Beauty & Hygiene,Oral Care,A19,01,599.25,4587,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-18850,Almond & Rose Soap,Himalaya,Beauty & Hygiene,Bath & Hand Wash,A19,02,92.65,18850,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-13841,Handwash - Original,Dettol,Beauty & Hygiene,Bath & Hand Wash,A19,03,292.01,13841,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15871,& Moms - Citrus Soap,Dettol,Beauty & Hygiene,Bath & Hand Wash,A19,04,195.0,15871,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16982,Slim Soft Toothbrush,Colgate,Beauty & Hygiene,Oral Care,A19,01,67.5,16982,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-23270,Handwash - Skin Care,Dettol,Beauty & Hygiene,Bath & Hand Wash,A19,02,265.08,23270,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-25792,& Moms - Sandal Soap,Dettol,Beauty & Hygiene,Bath & Hand Wash,A19,03,108.0,25792,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-19751,Mouthwash - Fresh Tea,Colgate,Beauty & Hygiene,Oral Care,A19,04,172.0,19751,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-20517,Pure Hands Tulsi Soap,Himalaya,Beauty & Hygiene,Bath & Hand Wash,A19,01,30.8,20517,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-6456,Soap - Neem & Turmeric,Himalaya,Beauty & Hygiene,Bath & Hand Wash,A19,02,54.1,6456,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-7747,Active Salt Toothpaste,Colgate,Beauty & Hygiene,Oral Care,A19,03,97.0,7747,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-9138,Natives Hand Sanitizer,Himalayan Natives,Beauty & Hygiene,Bath & Hand Wash,A19,04,162.5,9138,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-25164,Lip Balm,Himalaya,Beauty & Hygiene,Skin Care,A20,01,33.25,25164,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-21066,Under Eye Cream,Himalaya,Beauty & Hygiene,Skin Care,A20,02,160.0,21066,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16523,FootCare - Cream,Himalaya Wellness,Beauty & Hygiene,Skin Care,A20,03,49.5,16523,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-173,Pain Relief - Oil,Himalaya Wellness,Beauty & Hygiene,Hair Care,A20,04,90.0,173,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-18135,Anti Hair Fall Oil,Himalaya,Beauty & Hygiene,Hair Care,A20,01,207.0,18135,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-23324,Protein Hair Cream,Himalaya,Beauty & Hygiene,Hair Care,A20,02,72.0,23324,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-9121,Daily Shine Shampoo,Dove,Beauty & Hygiene,Hair Care,A20,03,60.0,9121,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10888,Purifying Neem Pack,Himalaya,Beauty & Hygiene,Skin Care,A20,04,175.5,10888,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-14311,Daily Shine Shampoo,Dove,Beauty & Hygiene,Hair Care,A20,01,355.0,14311,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-20188,Daily Shine Shampoo,Dove,Beauty & Hygiene,Hair Care,A20,02,242.25,20188,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-25046,Natural Shine Henna,Himalaya,Beauty & Hygiene,Hair Care,A20,03,75.0,25046,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-247,Peach Shine Lip Care,Himalaya,Beauty & Hygiene,Skin Care,A20,04,112.5,247,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-8102,Soothing Body Lotion,Himalaya,Beauty & Hygiene,Skin Care,A20,01,120.0,8102,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10913,Dryness Care Shampoo,Dove,Beauty & Hygiene,Hair Care,A20,02,130.0,10913,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-12270,Purifying Neem Scrub,Himalaya,Beauty & Hygiene,Skin Care,A20,03,114.75,12270,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-22985,Anti Hair Loss Cream,Himalaya,Beauty & Hygiene,Hair Care,A20,04,166.5,22985,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-2704,Anti-Dandruff Shampoo,Himalaya,Beauty & Hygiene,Hair Care,A20,01,72.75,2704,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-7161,Nourishing Skin Cream,Himalaya,Beauty & Hygiene,Skin Care,A20,02,71.25,7161,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10377,Dandruff Care Shampoo,Dove,Beauty & Hygiene,Hair Care,A20,03,150.0,10377,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-14651,Refreshing Fruit Pack,Himalaya,Beauty & Hygiene,Skin Care,A20,04,101.25,14651,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-1251,Baby Cream,Himalaya Baby,Baby Care,Baby Bath & Hygiene,A21,01,214.0,1251,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-7472,Baby Lotion,Himalaya Baby,Baby Care,Baby Bath & Hygiene,A21,02,257.0,7472,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-12324,Baby Powder,Himalaya Baby,Baby Care,Baby Bath & Hygiene,A21,03,53.0,12324,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-26890,Baby Powder,Himalaya Baby,Baby Care,Baby Bath & Hygiene,A21,04,215.0,26890,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-27080,Baby Powder,Himalaya,Baby Care,Baby Bath & Hygiene,A21,01,320.0,27080,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3107,Baby Hair Oil,Himalaya,Baby Care,Baby Bath & Hygiene,A21,02,220.0,3107,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-20245,Baby Hair Oil,Himalaya,Baby Care,Baby Bath & Hygiene,A21,03,125.0,20245,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4941,Baby Massage Oil,Himalaya Baby,Baby Care,Baby Bath & Hygiene,A21,04,175.0,4941,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-6805,Gentle Baby Soap,Himalaya,Baby Care,Baby Bath & Hygiene,A21,01,72.0,6805,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-7679,Gentle Baby Wash,Himalaya Baby,Baby Care,Baby Bath & Hygiene,A21,02,80.0,7679,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16543,Gentle Baby Soap,Himalaya,Baby Care,Baby Bath & Hygiene,A21,03,264.0,16543,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-22644,Baby Massage Oil,Himalaya Baby,Baby Care,Baby Bath & Hygiene,A21,04,400.0,22644,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-220,Gentle Baby Wipes,Himalaya,Baby Care,Diapers & Wipes,A21,01,699.0,220,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-17157,Rich Moisture Bar,Baby Dove,Baby Care,Baby Bath & Hygiene,A21,02,52.0,17157,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-26905,Diaper Rash Cream,Himalaya Baby,Baby Care,Diapers & Wipes,A21,03,120.0,26905,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-9149,Babycare Gift Pack,Himalaya Baby,Baby Care,Baby Bath & Hygiene,A21,04,470.0,9149,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-11159,Small - 28 Diapers,Himalaya Baby,Baby Care,Diapers & Wipes,A21,01,350.0,11159,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-839,Baby Wipes - Gentle,Himalaya Baby,Baby Care,Diapers & Wipes,A21,02,44.0,839,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-13320,Wipes - Gentle Baby,Himalaya Baby,Baby Care,Diapers & Wipes,A21,03,183.0,13320,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-25867,Soothing Baby Wipes,Himalaya,Baby Care,Diapers & Wipes,A21,04,79.0,25867,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-11363,Rinse Aid,Fortune,Cleaning & Household,All Purpose Cleaners,A22,01,150.0,11363,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16430,Detergent Bar,Surf Excel,Cleaning & Household,Detergents & Dishwash,A22,02,98.0,16430,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-11991,Dishwasher Salt,Fortune,Cleaning & Household,All Purpose Cleaners,A22,03,200.0,11991,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-9358,Dishwasher Tablet,Fortune,Cleaning & Household,All Purpose Cleaners,A22,04,440.0,9358,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16061,Easy Wash Detergent Liquid,Surf Excel,Cleaning & Household,Detergents & Dishwash,A22,01,165.0,16061,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-20468,Easy Wash Detergent Powder,Surf Excel,Cleaning & Household,Detergents & Dishwash,A22,02,360.0,20468,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-17850,Quick Wash Detergent Powder,Surf Excel,Cleaning & Household,Detergents & Dishwash,A22,03,350.0,17850,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-17930,Quick Wash Detergent Powder,Surf Excel,Cleaning & Household,Detergents & Dishwash,A22,04,570.0,17930,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-13567,Matic Top Load Detergent Powder,Surf Excel,Cleaning & Household,Detergents & Dishwash,A22,01,296.0,13567,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-23586,Matic Top Load Detergent Powder,Surf Excel,Cleaning & Household,Detergents & Dishwash,A22,02,635.0,23586,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-21486,Matic Liquid Detergent - Top Load,Surf Excel,Cleaning & Household,Detergents & Dishwash,A22,03,599.76,21486,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-22341,Matic Front Load Detergent Powder,Surf Excel,Cleaning & Household,Detergents & Dishwash,A22,04,325.0,22341,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-26509,Matic Front Load Detergent Powder,Surf Excel,Cleaning & Household,Detergents & Dishwash,A22,01,720.0,26509,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-6208,Washing Machine Cleaner - Imported,Dettol,Cleaning & Household,All Purpose Cleaners,A22,02,579.0,6208,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15089,"Detergent Powder - Matic, Top Load",Surf Excel,Cleaning & Household,Detergents & Dishwash,A22,03,875.0,15089,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3667,"Detergent Powder - Matic, Front Load",Surf Excel,Cleaning & Household,Detergents & Dishwash,A22,04,1150.0,3667,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-5777,"Floor Cleaner - Green Apple, Imported",Dettol,Cleaning & Household,All Purpose Cleaners,A22,01,429.0,5777,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-13580,"Detergent - Liquid, Matic, Front Load",Surf Excel,Cleaning & Household,Detergents & Dishwash,A22,02,308.0,13580,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15029,Spray & Wipe Floor Cleaner Green Apple,Dettol,Cleaning & Household,All Purpose Cleaners,A22,03,479.0,15029,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-23611,Anti-Bactarial Laundry Cleaner - Lavender,Dettol,Cleaning & Household,All Purpose Cleaners,A22,04,1149.0,23611,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3827,Oil Pot,Nirlon,"Kitchen, Garden & Pets",Steel Utensils,A23,01,249.0,3827,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15096,Oil Pot,Nirlon,"Kitchen, Garden & Pets",Steel Utensils,A23,02,269.0,15096,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-17633,Oil Pot,Nirlon,"Kitchen, Garden & Pets",Steel Utensils,A23,03,229.0,17633,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-7897,Ice Tong,Fackelmann,"Kitchen, Garden & Pets",Kitchen Accessories,A23,04,95.0,7897,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-14514,Egg Slicer,Fackelmann,"Kitchen, Garden & Pets",Kitchen Accessories,A23,01,249.0,14514,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-22443,Atta Maker,Crystal,"Kitchen, Garden & Pets",Kitchen Accessories,A23,02,269.0,22443,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-24883,Can Opener,Fackelmann,"Kitchen, Garden & Pets",Kitchen Accessories,A23,03,139.0,24883,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-312,Nicer Dicer,IRICH,"Kitchen, Garden & Pets",Kitchen Accessories,A23,04,475.0,312,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-9616,Super Dicer,Crystal,"Kitchen, Garden & Pets",Kitchen Accessories,A23,01,475.0,9616,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-20527,Dough Maker,IRICH,"Kitchen, Garden & Pets",Kitchen Accessories,A23,02,495.0,20527,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-5814,Hand Chopper,IRICH,"Kitchen, Garden & Pets",Kitchen Accessories,A23,03,595.0,5814,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-10049,Fruit Juicer,Crystal,"Kitchen, Garden & Pets",Kitchen Accessories,A23,04,449.0,10049,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-25,Veggie Cutter,IRICH,"Kitchen, Garden & Pets",Kitchen Accessories,A23,01,195.0,25,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3180,LPG Hose Pipe,Greenchef,"Kitchen, Garden & Pets",Kitchen Accessories,A23,02,199.0,3180,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-9528,Oil Dispenser,Aagam,"Kitchen, Garden & Pets",Steel Utensils,A23,03,299.0,9528,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16518,Oil Dispenser,Aagam,"Kitchen, Garden & Pets",Steel Utensils,A23,04,249.0,16518,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-2972,Knife - Tomato,Fackelmann,"Kitchen, Garden & Pets",Kitchen Accessories,A23,01,129.0,2972,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4110,Steel Ghee Pot,BB Home,"Kitchen, Garden & Pets",Steel Utensils,A23,02,199.0,4110,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-7772,Knife - Dicing,Cartini by Godrej,"Kitchen, Garden & Pets",Kitchen Accessories,A23,03,89.0,7772,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-14949,Kitchen Knives,IRICH,"Kitchen, Garden & Pets",Kitchen Accessories,A23,04,495.0,14949,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-24904,Freshcoat,Himalaya,"Kitchen, Garden & Pets",Pet Food & Accessories,A24,01,230.0,24904,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-3848,HimCal - Pet,Himalaya Pet Care,"Kitchen, Garden & Pets",Pet Food & Accessories,A24,02,120.0,3848,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-15498,Powder - Erina-Ep,Himalaya Pet Care,"Kitchen, Garden & Pets",Pet Food & Accessories,A24,03,190.0,15498,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-11638,Scavon - Vet Spray,Himalaya Pet Care,"Kitchen, Garden & Pets",Pet Food & Accessories,A24,04,140.0,11638,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-8821,Dog Spray - FreshCoat,Himalaya Pet Care,"Kitchen, Garden & Pets",Pet Food & Accessories,A24,01,520.0,8821,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-11120,Erina - Coat Cleanser,Himalaya Pet Care,"Kitchen, Garden & Pets",Pet Food & Accessories,A24,02,410.0,11120,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-13808,Dog Shampoo - Erina-EP,Himalaya Pet Care,"Kitchen, Garden & Pets",Pet Food & Accessories,A24,03,570.0,13808,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-4739,Dog Cleanser - Erina Coat,Himalaya Pet Care,"Kitchen, Garden & Pets",Pet Food & Accessories,A24,04,220.0,4739,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-21870,Furglow - Coat Conditioner,Himalaya Pet Care,"Kitchen, Garden & Pets",Pet Food & Accessories,A24,01,470.0,21870,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-27522,Furglow - Coat Conditioner,Himalaya Pet Care,"Kitchen, Garden & Pets",Pet Food & Accessories,A24,02,310.0,27522,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-1563,Rodeo Adult Dog - Chicken Flavour,Pedigree,"Kitchen, Garden & Pets",Pet Food & Accessories,A24,03,1620.0,1563,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-25685,"Dry Dog Food - Meat & Milk, For Puppy",Pedigree,"Kitchen, Garden & Pets",Pet Food & Accessories,A24,04,2492.0,25685,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-13112,Puppy Dry Dog Food Food - Chicken & Milk,Pedigree,"Kitchen, Garden & Pets",Pet Food & Accessories,A24,01,3132.8,13112,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-16043,"Dry Dog Food - Chicken & Milk, For Puppy",Pedigree,"Kitchen, Garden & Pets",Pet Food & Accessories,A24,02,2446.4,16043,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-25290,"Dry Dog Food - Vegetarian, For Adult Dogs",Pedigree,"Kitchen, Garden & Pets",Pet Food & Accessories,A24,03,295.0,25290,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-17377,"Dry Dog Food - Meat & Rice, For Adult Dogs",Pedigree,"Kitchen, Garden & Pets",Pet Food & Accessories,A24,04,1665.0,17377,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-7338,Puppy Small Dog Dry Food - Lamb & Milk Flavour,Pedigree,"Kitchen, Garden & Pets",Pet Food & Accessories,A24,01,643.5,7338,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-19980,"Meat Jerky Stix - Bacon Flavour, For Adult Dogs",Pedigree,"Kitchen, Garden & Pets",Pet Food & Accessories,A24,02,120.0,19980,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-13726,"Dry Dog Food - Meat & Vegetables, For Adult Dogs",Pedigree,"Kitchen, Garden & Pets",Pet Food & Accessories,A24,03,2992.0,13726,Kaggle / Suraj Jha,SmartKart synthetic demo map
+bb-1786,"Wet Dog Food - Chicken Chunks In Gravy, For Puppy",Pedigree,"Kitchen, Garden & Pets",Pet Food & Accessories,A24,04,171.5,1786,Kaggle / Suraj Jha,SmartKart synthetic demo map

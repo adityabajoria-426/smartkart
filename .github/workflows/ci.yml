@@ -1,0 +1,51 @@
+name: SmartKart CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: smartkart-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Verify SmartKart
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      CI: "true"
+      CLOUDFLARE_CF_FETCH_ENABLED: "false"
+      WRANGLER_SEND_METRICS: "false"
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - name: Install pinned package manager
+        run: npm install --global pnpm@11.25.0
+      - name: Install locked dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Type check
+        run: pnpm exec tsc --noEmit --incremental false
+      - name: Verify store routes
+        run: node scripts/check-map.mjs
+      - name: Verify accounts and data boundaries
+        run: node scripts/check-accounts.mjs
+      - name: Verify catalogue and shopping lists
+        run: node scripts/check-catalogue-lists.mjs
+      - name: Build application
+        run: npm run build
+      - name: Verify compiled Worker APIs
+        run: node scripts/check-http.mjs
