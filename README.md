@@ -2,8 +2,8 @@
   <img src="public/favicon.svg" width="76" alt="SmartKart logo">
 </p>
 <h1 align="center">SmartKart</h1>
-<p align="center"><strong>Better Shopping</strong><br>Supermarket navigation and trolley operations, in one workspace.</p>
-<p align="center"><strong>TypeScript · React · Three.js · Cloudflare D1</strong><br>v2.2 · Software demo · Private team project</p>
+<p align="center"><strong>Better Shopping</strong><br>A clear shopping companion. A separate workspace for store staff.</p>
+<p align="center"><strong>TypeScript · React · Three.js · Cloudflare D1</strong><br>v2.3 · Software demo · Private team project</p>
 <p align="center">
   <a href="START_HERE.md">Run locally</a> ·
   <a href="SOFTWARE_ROADMAP.md">Software roadmap</a> ·
@@ -13,7 +13,7 @@
 
 ![SmartKart 3D dashboard with entrance and exit docking stations](docs/images/dashboard-preview.jpg)
 
-*Dashboard design preview from the earlier v2 redesign. The v2.2 source also includes account permissions, catalogue administration and private named lists.*
+*Earlier v2 staff dashboard preview. This image does not show the v2.3 shopper redesign; updated screenshots await browser and phone verification.*
 
 ## What SmartKart does
 
@@ -24,24 +24,31 @@ The concept uses no deposit or checkout/payment-system integration.
 
 | Shopper companion | Store workspace |
 | --- | --- |
-| Interactive 3D and 2D store map | Five-bay trolley operations demo |
-| Product search with aisle and shelf labels | Product editor and archive controls |
+| List and Navigation views; 2D first, optional 3D | Five-bay trolley operations demo |
+| One product/aisle search with large Add controls | Product editor and archive controls |
 | Private guest and saved member lists | Validated CSV import and current-data export |
 | Quantities and reusable shopping lists | Staff/admin permission checks |
-| Walkway routing and closure detours | Task queue, alerts, analytics and maintenance |
+| Moving demo guidance, turns and closure detours | Task queue, alerts, analytics and maintenance |
 | Entrance pickup and exit return stations | Simulated verified-return workflow |
 
 ## Current release
 
-**v2.2** adds editable product records, CSV review/import/export and private named
-lists to the existing dashboard and account foundation. The catalogue starts from
-480 attributed dataset rows. Price, aisle and shelf changes feed into search and
-shopping routes; archived products stay in saved lists but leave route planning.
+**v2.3** introduces a shopper menu with **Shop, My lists, Help, Account**, a
+prominent product search and Start shopping action, clearer next-item guidance,
+and larger quantity/check-off controls. Staff operations have their own workspace.
+
+Navigation starts in 2D. A labelled demo walk updates the position dot, turn
+instructions and distance, and recalculates the next leg when the position or
+remaining list changes. Manual location selection is available immediately.
+A browser location adapter is implemented but **disabled until the store map is
+surveyed, calibrated and physically validated**. Read [navigation notes](docs/live-navigation.md).
 
 This is a **software demonstration**. The 100 × 78 m layout is synthetic, product
-prices are reference data, and dock signals are simulated. It does not provide
-continuous trolley tracking. Hosted real-account sign-in and visual checks for
-v2.2 remain unverified. See the [roadmap](SOFTWARE_ROADMAP.md) for release gates.
+prices are reference data, inventory availability is not connected, and dock
+signals are simulated. It does not yet provide real indoor shopper or trolley
+tracking. Desktop/mobile visual checks for this update remain unverified.
+The existing catalogue administration, private named lists and account controls
+are retained. See the [roadmap](SOFTWARE_ROADMAP.md) for release gates.
 
 ## Quick start
 
@@ -65,7 +72,7 @@ rerun. Read [START_HERE.md](START_HERE.md) for Windows instructions and troubles
 | --- | --- |
 | Interface | React + TypeScript, Vinext, Tailwind CSS and existing UI primitives |
 | Store visualisation | Three.js 3D scene, Canvas fallback and SVG 2D map |
-| Navigation | Walkway graph, Dijkstra paths, nearest-neighbour ordering and 2-opt improvements |
+| Navigation | Walkway graph, position-based next-leg routing, turn instructions and optional calibrated browser readings |
 | Server | Cloudflare-compatible Worker API handlers and server-rendered pages |
 | Persistence | Cloudflare D1, prepared SQL, Drizzle schema and append-only migrations |
 | Access | Platform identity in hosted use; application roles, private list ownership and guest tokens |
@@ -92,16 +99,17 @@ receipts protect completed operations against replay.
 ```sh
 npx --yes pnpm@11.25.0 exec tsc --noEmit --incremental false
 node scripts/check-map.mjs
+node scripts/check-navigation.mjs
 node scripts/check-accounts.mjs
 node scripts/check-catalogue-lists.mjs
 npm run build
 node scripts/check-http.mjs
 ```
 
-The source passed these checks before export. They cover routing, ownership,
+The source passed these checks before export. They cover moving navigation, routing, ownership,
 permissions, migrations, CSV handling, list operations and compiled Worker APIs.
 The included **SmartKart CI** workflow runs them on pushes to `main` and pull
-requests targeting `main`. Its first GitHub run still needs to succeed after upload.
+requests targeting `main`. The new version must pass CI on its pull request after upload.
 It performs checks only and does not deploy a website.
 
 ## Build together
@@ -124,4 +132,4 @@ third-party notices and dataset terms remain applicable.
 
 ---
 
-[Setup](START_HERE.md) · [Roadmap](SOFTWARE_ROADMAP.md) · [Catalogue & lists](docs/catalogue-and-lists.md) · [Framework reference](FRAMEWORK_REFERENCE.md)
+[Setup](START_HERE.md) · [Roadmap](SOFTWARE_ROADMAP.md) · [Navigation](docs/live-navigation.md) · [Catalogue & lists](docs/catalogue-and-lists.md) · [Framework reference](FRAMEWORK_REFERENCE.md)

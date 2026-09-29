@@ -41,6 +41,8 @@ jobs:
         run: pnpm exec tsc --noEmit --incremental false
       - name: Verify store routes
         run: node scripts/check-map.mjs
+      - name: Verify moving navigation
+        run: node scripts/check-navigation.mjs
       - name: Verify accounts and data boundaries
         run: node scripts/check-accounts.mjs
       - name: Verify catalogue and shopping lists

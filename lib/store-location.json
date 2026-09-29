@@ -1,0 +1,5 @@
+{
+  "enabled": false,
+  "calibration": null,
+  "note": "Enable only after replacing the synthetic map with a surveyed store map and supplying its geographic calibration. See docs/live-navigation.md."
+}
