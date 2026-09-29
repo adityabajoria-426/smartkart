@@ -1,3 +1,5 @@
+import { randomBytes } from "node:crypto";
+import "./scripts/sites-env.mjs";
 import vinext from "vinext";
 import { defineConfig } from "vite";
 import hostingConfig from "./.openai/hosting.json";
@@ -35,7 +37,9 @@ const localBindingConfig = {
     : [],
 };
 
-export default defineConfig(async () => {
+export default defineConfig(async ({ command }) => {
+  const localAuth = command === "serve" && !managedLinux;
+  const signingKey = localAuth ? randomBytes(32).toString("hex") : "";
   // Use Miniflare's local Request.cf placeholder unless fetching is requested.
   process.env.CLOUDFLARE_CF_FETCH_ENABLED ??= "false";
   process.env.WRANGLER_SEND_METRICS ??= "false";
@@ -52,16 +56,33 @@ export default defineConfig(async () => {
 
   return {
     server: {
-      ...(managedLinux ? { host: "0.0.0.0", allowedHosts: ["terminal.local"] } : {}),
-      ...(isCodexSeatbeltSandbox ? { watch: { useFsEvents: false, usePolling: true } } : {}),
+      ...(managedLinux
+        ? { host: "0.0.0.0", allowedHosts: ["terminal.local"] }
+        : {}),
+      ...(isCodexSeatbeltSandbox
+        ? { watch: { useFsEvents: false, usePolling: true } }
+        : {}),
     },
     plugins: [
       vinext(),
-      sites({ mockAuth: !managedLinux }),
+      sites({ mockAuth: localAuth, signingKey }),
       cloudflare({
         viteEnvironment: { name: "rsc", childEnvironments: ["ssr"] },
         inspectorPort: false,
-        config: localBindingConfig,
+        ...(command === "serve" && process.env.SMARTKART_TEST_STATE_DIR
+          ? { persistState: { path: process.env.SMARTKART_TEST_STATE_DIR } }
+          : {}),
+        config: {
+          ...localBindingConfig,
+          ...(localAuth
+            ? {
+                vars: {
+                  SMARTKART_AUTH_MODE: "local-development",
+                  SMARTKART_DEV_AUTH_KEY: signingKey,
+                },
+              }
+            : {}),
+        },
       }),
     ],
   };

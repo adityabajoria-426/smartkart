@@ -1,3 +1,4 @@
+import { createHmac } from "node:crypto";
 // Vendored from @openai/sites-vite-plugin 0.2.0 (openai/sites#9).
 // See sites-vite-plugin.LICENSE for the upstream MIT license.
 import { access, cp, mkdir, rm } from "node:fs/promises";
@@ -29,7 +30,7 @@ async function exists(path: string): Promise<boolean> {
   }
 }
 
-export function sites({ mockAuth = true } = {}): Plugin {
+export function sites({ mockAuth = true, signingKey = "" } = {}): Plugin {
   let root = process.cwd();
   let command: "build" | "serve" = "build";
 
@@ -40,13 +41,16 @@ export function sites({ mockAuth = true } = {}): Plugin {
       command = config.command;
     },
     configureServer(server) {
-      if (!mockAuth) return;
+      if (!mockAuth || !signingKey) return;
       const secure = Boolean(server.config.server.https);
 
       server.config.logger.info(`Sites local sign-in: ${localEmail}`);
       server.middlewares.use((request, response, next) => {
         for (const name of Object.keys(request.headers)) {
-          if (name.startsWith("oai-authenticated-user-")) {
+          if (
+            name.startsWith("oai-authenticated-user-") ||
+            name === "x-smartkart-local-assertion"
+          ) {
             removeHeader(request, name);
           }
         }
@@ -106,17 +110,26 @@ export function sites({ mockAuth = true } = {}): Plugin {
         const signOut = url.pathname === "/signout-with-chatgpt";
         if (!signIn && !signOut) {
           if (signInCookies.length === 1 && signInCookies[0] === "1") {
-            setHeader(request, "oai-authenticated-user-id", localUserId);
-            setHeader(request, "oai-authenticated-user-email", localEmail);
+            const head = Buffer.from(
+              JSON.stringify({ alg: "HS256", typ: "JWT" }),
+            ).toString("base64url");
+            const body = Buffer.from(
+              JSON.stringify({
+                sub: localUserId,
+                email: localEmail,
+                name: localFullName,
+                iss: "smartkart-local",
+                aud: "smartkart-local",
+                exp: Math.floor(Date.now() / 1000) + 60,
+              }),
+            ).toString("base64url");
+            const signature = createHmac("sha256", signingKey)
+              .update(head + "." + body)
+              .digest("base64url");
             setHeader(
               request,
-              "oai-authenticated-user-full-name",
-              localFullName,
-            );
-            setHeader(
-              request,
-              "oai-authenticated-user-full-name-encoding",
-              "percent-encoded-utf-8",
+              "x-smartkart-local-assertion",
+              head + "." + body + "." + signature,
             );
           }
           next();

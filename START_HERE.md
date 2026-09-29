@@ -1,22 +1,26 @@
-# SmartKart v2.3 — start here
+# SmartKart v2.4 — start here
 
-This release adds a shopper-first interface and position-based turn guidance.
-It retains the staff dashboard, private lists, product administration, CSV tools
-and existing database migrations. Prepared 28 September 2026.
+This update improves identity verification, request reliability, loading, trip recovery, search and help tracking. Prepared 30 September 2026.
 
-**Already running v2.2?** Apply the supplied v2.3 update package to a clean Git
-working tree using its `APPLY_UPDATE.md`. This update adds no dependencies or
-migrations. Keep your current installation and local database. Stop the running
-server before applying the patch, then restart it with:
+## Updating your working v2.3 copy
+
+Stop the running server with Ctrl+C. Use the supplied update ZIP's `APPLY_UPDATE.md` and guarded updater against a clean v2.3 Git working tree. It checks compatibility and creates `feature/reliability-v2.4`; it does not commit, push or deploy.
+
+Then run from the existing `smartkart` folder:
 
 ```sh
-node scripts/run-framework.mjs dev
+pnpm install --frozen-lockfile
+node scripts/setup-local.mjs
+pnpm dev
 ```
 
-Open `/shop`. Search, add products, select **Start shopping**, then expand
-**Demo walk & route options** to try moving turn instructions. Automatic phone
-positioning remains disabled until a real store map is calibrated and validated.
-Read [docs/live-navigation.md](docs/live-navigation.md) for details.
+Playwright is the only added development dependency. Migration 0003 adds three history indexes; setup preserves existing data and applies only pending migrations. Keep `.dev.vars`, your lockfile and the project folder.
+
+Open the URL printed by the terminal and go to `/shop`. Try a list, start a trip, refresh the page and confirm your current location to resume. Use Help to see request status; a locally signed-in staff member can accept/complete it at `/activity`.
+
+If startup fails, run `pnpm doctor` and share that output plus the full error. The earlier Windows `ECONNRESET` has not been diagnosed from the screenshot alone.
+
+Production member/staff sign-in must be configured and reviewed before deployment. Read [authentication requirements](docs/authentication.md). Real indoor positioning remains disabled until a surveyed map and reliable location source are validated.
 
 ## Roadmap and shared development
 
