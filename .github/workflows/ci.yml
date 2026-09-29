@@ -47,7 +47,50 @@ jobs:
         run: node scripts/check-accounts.mjs
       - name: Verify catalogue and shopping lists
         run: node scripts/check-catalogue-lists.mjs
+      - name: Verify identity, request ordering, search and trip recovery
+        run: pnpm test:logic
       - name: Build application
         run: npm run build
       - name: Verify compiled Worker APIs
         run: node scripts/check-http.mjs
+      - name: Check portable startup
+        run: pnpm test:startup
+      - name: Install Chromium for browser checks
+        run: pnpm exec playwright install --with-deps chromium
+      - name: Check mobile shopper and desktop staff workflows
+        run: pnpm test:browser
+      - name: Preserve browser and startup diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: linux-test-diagnostics
+          path: outputs/tests/
+          retention-days: 7
+
+  windows-startup:
+    name: Windows startup
+    runs-on: windows-latest
+    timeout-minutes: 15
+    env:
+      CI: "true"
+      CLOUDFLARE_CF_FETCH_ENABLED: "false"
+      WRANGLER_SEND_METRICS: "false"
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - run: npm install --global pnpm@11.25.0
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm doctor
+      - run: pnpm test:startup
+      - name: Preserve startup diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-startup-diagnostics
+          path: outputs/tests/
+          retention-days: 7

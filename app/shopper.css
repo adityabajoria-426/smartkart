@@ -88,3 +88,17 @@
 .shopper-shell .quantity-stepper button{width:44px;height:44px;color:var(--shop-ink)}
 .shopper-shell .saved-list-item>[data-slot=checkbox],.shopper-shell .saved-list-item>.quiet-icon{width:44px;height:44px;flex-shrink:0}
 @media(max-width:600px){.shopper-shell .saved-list-item{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:8px}.shopper-shell .saved-list-item>.quantity-stepper{grid-column:2;grid-row:2;margin-left:0;width:max-content}.shopper-shell .saved-list-item>.quiet-icon{grid-column:3;grid-row:1;margin-left:0}}
+
+.help-requests{max-height:40vh;overflow:auto}.help-requests article,.history-panel article{border-top:1px solid #cbd5e1;padding:16px 0}.help-requests strong{color:#144e75}.history-panel{margin-top:24px}.history-panel select{min-height:44px;margin:12px}.history-panel .button{margin:8px 8px 8px 0}.task-card small{display:block}.task-card .button{margin-top:12px}
+
+/* Request history remains readable in both the shopper dialog and staff workspace. */
+.help-dialog .form-label,.help-dialog [data-slot="dialog-description"],.help-dialog small{color:#425970}
+.help-dialog .button,.help-dialog .small-button{min-height:44px}
+.history-panel{padding:24px}
+.history-panel h2{font-size:18px;font-weight:700;margin-bottom:8px}
+.history-panel>p{color:#425970;line-height:1.6}
+.history-panel .task-card{padding:20px;margin-top:16px}
+.task-card p,.task-card small{color:#425970}
+.sk-dark .task-card p,.sk-dark .task-card small,.sk-dark .history-panel>p,.sk-dark .help-dialog .form-label,.sk-dark .help-dialog [data-slot="dialog-description"],.sk-dark .help-dialog small{color:#bed0e5}
+.sk-dark .help-requests strong{color:#a5d8ef}
+@media(max-width:600px){.history-panel{padding:16px}}

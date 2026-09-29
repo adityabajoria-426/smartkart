@@ -1,6 +1,6 @@
 # SmartKart software roadmap
 
-**Current update:** v2.3 · **Updated:** 28 September 2026 · **Status:** working software demo; not yet a real-store pilot.
+**Current update:** v2.4 · **Updated:** 30 September 2026 · **Status:** working software demo; not yet a real-store pilot.
 
 This roadmap distinguishes implemented software from unverified behaviour and future work. It is based on the source identified in `EXPORT_INFO.json`. Future tasks below are planned, not shipped. No supermarket partner, measured branch plan or connected dock is currently assumed.
 
@@ -14,19 +14,35 @@ This roadmap distinguishes implemented software from unverified behaviour and fu
 - Guest operation requires a supervised store process and indoor return point. Software does not eliminate physical trolley redistribution.
 - Keep the original hosted site private. Team development uses this separate repository and local or separately hosted copies.
 
+## v2.4 work completed in source
+
+- [x] Ignore unsigned platform identity headers; verify signed local assertions and configured Access application JWTs.
+- [x] Shared API/state hook with cancellation, response tickets, list/store revisions and serialized mutations.
+- [x] Catalogue revision reuse and conditional responses; defer 3D, staff workflows and analytics.
+- [x] Bounded operational snapshots, accurate database totals and indexed cursor history.
+- [x] Paused trip restoration scoped to list/map, ranked multiword/alias/typo search and more-results control.
+- [x] Private shopper help status, exclusive task acceptance and assignee-only completion.
+- [x] Browser workflow suite, startup diagnostics and Windows CI job.
+- [ ] Run the updated CI on GitHub and review with the teammate; no push/merge is performed by this package.
+- [ ] Configure production identity, check direct-origin access/logout and plan any account migration.
+- [ ] Validate on real phones and reproduce the previous Windows connection reset if it recurs.
+- [ ] Survey/calibrate a real branch and validate indoor positioning before enabling live tracking.
+
+See [current verification evidence](docs/v2.4-verification.md) and [implementation notes](docs/reliability-v2.4.md). The v2.3 verification narrative below is historical.
+
 ## 1. Current baseline
 
-| Area | Implemented through v2.3 | Remaining boundary |
+| Area | Implemented through v2.4 | Remaining boundary |
 | --- | --- | --- |
 | Dashboard | Responsive operations screens, light/dark appearance, activity, tasks, analytics, alerts and maintenance | Operational data and hardware events are demo records |
-| Shopper experience | Shop/My lists/Help/Account menu, one product/aisle search, List/Navigation views, next item, large controls and 2D default | Browser and actual-phone visual/touch verification pending; stock is not connected |
+| Shopper experience | Shop/My lists/Help/Account menu, one product/aisle search, List/Navigation views, next item, large controls and 2D default | Browser workflows tested; actual-phone visual/touch verification pending; stock is not connected |
 | Navigation | Position-based next-leg routes, turns/distances, manual location, labelled demo walk, stale/accuracy handling and gated browser adapter; 24 departments and closure detours | Synthetic map; surveyed calibration and reliable indoor location source required; no real tracking enabled |
 | Trolleys | Simulated issue, five-condition return, timed dwell and duplicate/conflict protection | No physical lock or sensor connection |
-| Accounts | Guest sessions, optional platform member sign-in, member/staff/admin roles, server permission checks | Real hosted account sign-in/logout still needs verification |
+| Accounts | Guest sessions, verified configurable member sign-in, member/staff/admin roles, server permission checks | Real hosted account sign-in/logout still needs verification |
 | Storage | Structured records, migrations, preserved legacy snapshot, transactional writes and receipts | Retention jobs, backup/restore and production monitoring remain |
 | Catalogue | 480-product seed, staff add/edit/archive, aliases, price and aisle/shelf editing, CSV validation/import/export | One primary location per product; shelf label is not a precise route coordinate |
 | Lists | Private guest/member lists, up to 20 named member lists, quantities, copies, resets and explicit guest-list copying | Cross-device and visual account flows still need manual verification |
-| Collaboration | Portable source, local setup, roadmap, contribution guide, issue/PR templates and GitHub CI | v2.3 must be uploaded as a feature branch, pass CI and receive teammate review |
+| Collaboration | Portable source, local setup, roadmap, contribution guide, issue/PR templates and GitHub CI | v2.4 must be uploaded as a feature branch, pass CI and receive teammate review |
 
 ### Verification already completed
 
@@ -121,7 +137,7 @@ For real return confirmation, preserve all five conditions: correct trolley iden
 
 ## 7. First team work cycle
 
-1. Apply v2.3 on its feature branch in the private repository; ensure the intended collaborator has accepted the invitation and can reproduce local setup.
+1. Apply v2.4 on its feature branch in the private repository; ensure the intended collaborator has accepted the invitation and can reproduce local setup.
 2. Create issues QA-01, QA-02 and QA-03 using the templates. Assign one owner and one reviewer per issue.
 3. Record manual test evidence and resolve failures before expanding features.
 4. Take NAV-02 with a real store and chosen phone/trolley location source when available; use the labelled demo meanwhile. Continue REL-01 and device-contract tasks independently.

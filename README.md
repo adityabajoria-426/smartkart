@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">SmartKart</h1>
 <p align="center"><strong>Better Shopping</strong><br>A clear shopping companion. A separate workspace for store staff.</p>
-<p align="center"><strong>TypeScript · React · Three.js · Cloudflare D1</strong><br>v2.3 · Software demo · Private team project</p>
+<p align="center"><strong>TypeScript · React · Three.js · Cloudflare D1</strong><br>v2.4 · Software demo · Private team project</p>
 <p align="center">
   <a href="START_HERE.md">Run locally</a> ·
   <a href="SOFTWARE_ROADMAP.md">Software roadmap</a> ·
@@ -13,7 +13,7 @@
 
 ![SmartKart 3D dashboard with entrance and exit docking stations](docs/images/dashboard-preview.jpg)
 
-*Earlier v2 staff dashboard preview. This image does not show the v2.3 shopper redesign; updated screenshots await browser and phone verification.*
+*Earlier v2 staff dashboard preview. This image does not show the v2.3 shopper redesign; see the v2.4 verification report for current browser coverage; actual-phone verification remains pending.*
 
 ## What SmartKart does
 
@@ -33,7 +33,11 @@ The concept uses no deposit or checkout/payment-system integration.
 
 ## Current release
 
-**v2.3** introduces a shopper menu with **Shop, My lists, Help, Account**, a
+**v2.4** adds verified identity handling, protected response ordering, catalogue revision caching, deferred 3D/staff tools, bounded history with pagination, paused trip recovery, ranked search and shopper/staff help status tracking. It also adds browser workflow checks and a Windows startup CI job.
+
+Read [the v2.4 reliability notes](docs/reliability-v2.4.md), [authentication deployment requirements](docs/authentication.md) and [verification results](docs/v2.4-verification.md). Production authentication still needs provider configuration and a deployment check; no hosting settings are changed by this update.
+
+The v2.3 shopper foundation provides a shopper menu with **Shop, My lists, Help, Account**, a
 prominent product search and Start shopping action, clearer next-item guidance,
 and larger quantity/check-off controls. Staff operations have their own workspace.
 
@@ -46,7 +50,7 @@ surveyed, calibrated and physically validated**. Read [navigation notes](docs/li
 This is a **software demonstration**. The 100 × 78 m layout is synthetic, product
 prices are reference data, inventory availability is not connected, and dock
 signals are simulated. It does not yet provide real indoor shopper or trolley
-tracking. Desktop/mobile visual checks for this update remain unverified.
+tracking. Chromium desktop and mobile-emulation workflows pass; actual-phone checks remain pending.
 The existing catalogue administration, private named lists and account controls
 are retained. See the [roadmap](SOFTWARE_ROADMAP.md) for release gates.
 
@@ -75,7 +79,7 @@ rerun. Read [START_HERE.md](START_HERE.md) for Windows instructions and troubles
 | Navigation | Walkway graph, position-based next-leg routing, turn instructions and optional calibrated browser readings |
 | Server | Cloudflare-compatible Worker API handlers and server-rendered pages |
 | Persistence | Cloudflare D1, prepared SQL, Drizzle schema and append-only migrations |
-| Access | Platform identity in hosted use; application roles, private list ownership and guest tokens |
+| Access | Verified Access JWTs in configured deployments; signed loopback demo identity; application roles and private guest/member lists |
 
 The shopper and staff views share the same data contracts. Permissions are checked
 on the server. Mutations use revision checks and transactional batches; request
@@ -100,10 +104,14 @@ receipts protect completed operations against replay.
 npx --yes pnpm@11.25.0 exec tsc --noEmit --incremental false
 node scripts/check-map.mjs
 node scripts/check-navigation.mjs
+pnpm test:logic
 node scripts/check-accounts.mjs
 node scripts/check-catalogue-lists.mjs
 npm run build
 node scripts/check-http.mjs
+pnpm test:startup
+pnpm exec playwright install chromium
+pnpm test:browser
 ```
 
 The source passed these checks before export. They cover moving navigation, routing, ownership,

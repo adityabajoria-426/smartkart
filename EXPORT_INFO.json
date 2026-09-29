@@ -1,10 +1,10 @@
 {
   "project": "SmartKart",
-  "version": "2.3 \u2014 shopper experience and moving navigation foundation",
-  "export_date": "2026-09-28",
+  "version": "2.4 \u2014 reliability, verified identity and trip recovery",
+  "export_date": "2026-09-30",
   "timezone": "Asia/Kolkata",
   "source_commit": "f652bca886d66af722ed76f1f0c35a956b42c7de",
-  "application_source": "Updated from the v2.2 portable GitHub-ready source. The source_commit field identifies the earlier published baseline, not this unpushed update.",
+  "application_source": "Updated from the delivered v2.3 GitHub update. source_commit identifies the earlier published Site baseline; it is not a v2.4 GitHub commit.",
   "excluded": [
     "Git history and credentials",
     "Original hosted Site identity and access configuration",
@@ -14,27 +14,24 @@
     "Runtime secrets and environment files"
   ],
   "verification": {
-    "original_source": "TypeScript, production build, route, account/database, catalogue/list and isolated Worker HTTP checks passed in the source checkout.",
-    "portable_export": {
-      "build": "passed on Linux with the unchanged locked dependency set",
-      "new_local_database": "all three migrations applied successfully",
-      "repeat_local_setup": "passed; no migrations reapplied",
-      "development_start": "server starts with portable mock identity and local example allowlist",
-      "development_sign_in": "HTTP sign-in interaction was not verified; the test shell could not reach the local development server"
-    },
-    "windows_macos": "Commands are cross-platform; not executed on Windows or macOS in this environment.",
-    "shopper_navigation_update": {
+    "linux_node_24": {
       "typescript": "passed",
-      "navigation_checks": "passed: calibration, accuracy, staleness, routes, turns, arrivals and simulated movement",
-      "production_build": "passed on Linux",
-      "compiled_worker_http": "passed with disposable test data",
-      "visual_and_real_phone": "not verified; local browser preview access blocked",
-      "real_indoor_positioning": "not enabled or tested; surveyed map and reliable location source required",
-      "github_ci": "not run for this update"
-    }
+      "production_build": "passed",
+      "map_navigation": "passed",
+      "identity_and_response_order": "passed",
+      "search_trip_recovery": "passed",
+      "sqlite_accounts_catalogue_lists": "passed",
+      "compiled_worker_http": "passed, including spoofing, help ownership and history pagination",
+      "portable_startup": "passed, including a temporary project path containing spaces and real signed local sign-in",
+      "browser": "passed with Playwright 1.62.1 and alternate Chromium 153: mobile shopper and desktop staff workflows"
+    },
+    "windows": "CI startup job added; not run on Windows in this environment. Earlier ECONNRESET root cause remains unconfirmed.",
+    "github_ci": "not run for v2.4; run after pushing this update",
+    "production_authentication": "adapter and tests implemented; provider setup, host review and any account migration still required",
+    "actual_phone_and_store": "not verified; real indoor positioning remains disabled"
   },
   "repository_preparation": {
-    "date": "2026-09-28",
+    "date": "2026-09-30",
     "includes": [
       "Full software roadmap with acceptance criteria and release gates",
       "Branded README with earlier v2 dashboard preview",
@@ -43,8 +40,10 @@
       "GitHub Actions verification workflow and editor conventions",
       "Third-party attribution notes"
     ],
-    "application_changes": "Shopper menu, product search, list/navigation views, 2D default, larger controls, manual/demo moving guidance, gated geolocation adapter and navigation tests.",
-    "github_execution": "The project owner completed the private repository and baseline CI. This v2.3 update has not been pushed or deployed; collaborator acceptance must be checked by the owner."
+    "application_changes": "Verified identity; response-order protection; shared state hook; deferred 3D/staff views; catalogue revisions; bounded history; paused trip recovery; ranked search; help request ownership and status; startup diagnostics and browser/Windows CI.",
+    "github_execution": "v2.3 feature-branch push and CI were previously confirmed. This v2.4 update is prepared for local application; no v2.4 GitHub push, merge or deployment has been performed."
   },
-  "checksum_basis": "LF-normalized tracked Git contents, excluding SHA256SUMS.txt itself. Existing working-tree line endings can differ; verify from a clean checkout."
+  "checksum_basis": "LF-normalized tracked Git contents, excluding SHA256SUMS.txt itself. Existing working-tree line endings can differ; verify from a clean checkout.",
+  "baseline_version": "2.3",
+  "baseline_tree": "e8dd3f92071d0d58c11906999f27119b6fe722e6"
 }
