@@ -3,6 +3,7 @@ import "./globals.css";
 import "./redesign.css";
 import "./accounts.css";
 import "./catalogue.css";
+import "./shopper.css";
 
 export const metadata: Metadata = {
   title: "SmartKart | Better Shopping",

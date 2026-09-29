@@ -1,10 +1,10 @@
 {
   "project": "SmartKart",
-  "version": "2.2 — catalogue administration and private named lists",
-  "export_date": "2026-09-27",
+  "version": "2.3 \u2014 shopper experience and moving navigation foundation",
+  "export_date": "2026-09-28",
   "timezone": "Asia/Kolkata",
   "source_commit": "f652bca886d66af722ed76f1f0c35a956b42c7de",
-  "application_source": "Application code, schema and migrations match the published source commit. Export-only adjustments remove the original Site ID, add local setup and example identity configuration, and update handoff documentation.",
+  "application_source": "Updated from the v2.2 portable GitHub-ready source. The source_commit field identifies the earlier published baseline, not this unpushed update.",
   "excluded": [
     "Git history and credentials",
     "Original hosted Site identity and access configuration",
@@ -22,10 +22,19 @@
       "development_start": "server starts with portable mock identity and local example allowlist",
       "development_sign_in": "HTTP sign-in interaction was not verified; the test shell could not reach the local development server"
     },
-    "windows_macos": "Commands are cross-platform; not executed on Windows or macOS in this environment."
+    "windows_macos": "Commands are cross-platform; not executed on Windows or macOS in this environment.",
+    "shopper_navigation_update": {
+      "typescript": "passed",
+      "navigation_checks": "passed: calibration, accuracy, staleness, routes, turns, arrivals and simulated movement",
+      "production_build": "passed on Linux",
+      "compiled_worker_http": "passed with disposable test data",
+      "visual_and_real_phone": "not verified; local browser preview access blocked",
+      "real_indoor_positioning": "not enabled or tested; surveyed map and reliable location source required",
+      "github_ci": "not run for this update"
+    }
   },
   "repository_preparation": {
-    "date": "2026-09-27",
+    "date": "2026-09-28",
     "includes": [
       "Full software roadmap with acceptance criteria and release gates",
       "Branded README with earlier v2 dashboard preview",
@@ -34,7 +43,8 @@
       "GitHub Actions verification workflow and editor conventions",
       "Third-party attribution notes"
     ],
-    "application_changes": "None; this revision changes documentation and repository configuration only.",
-    "github_execution": "Repository not created; invitations not sent; workflow not yet run on GitHub."
-  }
+    "application_changes": "Shopper menu, product search, list/navigation views, 2D default, larger controls, manual/demo moving guidance, gated geolocation adapter and navigation tests.",
+    "github_execution": "The project owner completed the private repository and baseline CI. This v2.3 update has not been pushed or deployed; collaborator acceptance must be checked by the owner."
+  },
+  "checksum_basis": "LF-normalized tracked Git contents, excluding SHA256SUMS.txt itself. Existing working-tree line endings can differ; verify from a clean checkout."
 }

@@ -1,6 +1,6 @@
 # SmartKart software roadmap
 
-**Baseline:** v2.2 · **Updated:** 27 September 2026 · **Status:** working software demo; not yet a real-store pilot.
+**Current update:** v2.3 · **Updated:** 28 September 2026 · **Status:** working software demo; not yet a real-store pilot.
 
 This roadmap distinguishes implemented software from unverified behaviour and future work. It is based on the source identified in `EXPORT_INFO.json`. Future tasks below are planned, not shipped. No supermarket partner, measured branch plan or connected dock is currently assumed.
 
@@ -16,22 +16,32 @@ This roadmap distinguishes implemented software from unverified behaviour and fu
 
 ## 1. Current baseline
 
-| Area | Implemented in v2.2 | Remaining boundary |
+| Area | Implemented through v2.3 | Remaining boundary |
 | --- | --- | --- |
 | Dashboard | Responsive operations screens, light/dark appearance, activity, tasks, analytics, alerts and maintenance | Operational data and hardware events are demo records |
-| Navigation | Interactive 3D/2D views, shared coordinates, 24 departments, 72 shelf rows, walkway routing and a closure detour | Synthetic floor plan; manual starting position; not real tracking |
+| Shopper experience | Shop/My lists/Help/Account menu, one product/aisle search, List/Navigation views, next item, large controls and 2D default | Browser and actual-phone visual/touch verification pending; stock is not connected |
+| Navigation | Position-based next-leg routes, turns/distances, manual location, labelled demo walk, stale/accuracy handling and gated browser adapter; 24 departments and closure detours | Synthetic map; surveyed calibration and reliable indoor location source required; no real tracking enabled |
 | Trolleys | Simulated issue, five-condition return, timed dwell and duplicate/conflict protection | No physical lock or sensor connection |
 | Accounts | Guest sessions, optional platform member sign-in, member/staff/admin roles, server permission checks | Real hosted account sign-in/logout still needs verification |
 | Storage | Structured records, migrations, preserved legacy snapshot, transactional writes and receipts | Retention jobs, backup/restore and production monitoring remain |
 | Catalogue | 480-product seed, staff add/edit/archive, aliases, price and aisle/shelf editing, CSV validation/import/export | One primary location per product; shelf label is not a precise route coordinate |
 | Lists | Private guest/member lists, up to 20 named member lists, quantities, copies, resets and explicit guest-list copying | Cross-device and visual account flows still need manual verification |
-| Collaboration | Portable source, local setup, roadmap, contribution guide, issue/PR templates and proposed GitHub CI | GitHub repository, invitations and first hosted CI run are user setup steps |
+| Collaboration | Portable source, local setup, roadmap, contribution guide, issue/PR templates and GitHub CI | v2.3 must be uploaded as a feature branch, pass CI and receive teammate review |
 
 ### Verification already completed
 
 The source passed TypeScript, production build, route checks, SQLite account/database checks, catalogue/list checks and compiled-Worker HTTP tests. The portable export built successfully and its three migrations applied, including a repeat setup without reapplying them. Tests covered ownership, permissions, stale writes, transactional rollback, duplicate requests, CSV round-trips and page rendering.
 
-**Still unverified:** visual browser interaction for v2.2, hosted real-account login/logout, portable mock sign-in interaction, and Windows/macOS execution. A successful automated test is not a claim that those checks passed. The new GitHub workflow has not run on GitHub yet.
+The v2.3 navigation checks additionally cover moving positions, coordinate conversion,
+accuracy/staleness rejection, turns, arrivals, closed paths and route deviation.
+The new update was type-checked, built and tested with an isolated compiled Worker.
+
+**Still unverified for v2.3:** interactive desktop rendering, screen-reader use,
+actual-phone layout/tapping, real browser geolocation and indoor hardware. Browser
+preview access was blocked in the development environment. Local setup and baseline
+CI were previously confirmed by the project owner; the v2.3 changes have not run
+on GitHub. Hosted real-account login/logout and macOS execution remain unverified.
+See [navigation notes](docs/live-navigation.md) for the device test checklist.
 
 ## 2. Milestones and priorities
 
@@ -61,6 +71,7 @@ M2–M4 can be developed using the existing concept store. Complete M1 first so 
 | CAT-01 | P1 | Multiple product locations | Support primary/secondary locations tied to a map version; prevent links to invalid aisles; preserve location update history |
 | QR-01 | P1 | Aisle QR pages | A valid QR selects an explicit mapped start position; show where it came from; invalid or outdated map links get a useful error |
 | QR-02 | P1 | Trolley/session pairing | A trolley QR identifies the trolley; pairing is authorised and conflict-checked; a public QR alone never grants physical unlock authority |
+| NAV-02 | P0 before live positioning | Surveyed map and reliable indoor source | Replace the synthetic map, register its origin/bearing, test adjacent aisles and turns on real devices, reject uncertain/stale positions; do not enable for shoppers until demonstrated |
 | NAV-01 | P1 | Capacity-aware return recommendation | Choose a reachable, serviceable bay with space; exclude offline/isolated/stale bays; recheck availability and provide a staffed fallback when none are usable |
 | OPS-01 | P1 | Staff assignment and redistribution | Assign tasks to enrolled staff; generate threshold-based redistribution requests without duplicates; record actual confirmed movements |
 | OPS-02 | P1 | Contextual help and alert lifecycle | Include shopper-selected aisle and authorised trolley/session context; record acknowledgement, owner, resolution and timestamps |
@@ -110,10 +121,10 @@ For real return confirmation, preserve all five conditions: correct trolley iden
 
 ## 7. First team work cycle
 
-1. Create the private GitHub repository, add the intended collaborator and reproduce local setup.
+1. Apply v2.3 on its feature branch in the private repository; ensure the intended collaborator has accepted the invitation and can reproduce local setup.
 2. Create issues QA-01, QA-02 and QA-03 using the templates. Assign one owner and one reviewer per issue.
 3. Record manual test evidence and resolve failures before expanding features.
-4. Take REL-01 next, then choose a map/navigation task and a device-contract task according to team capacity.
+4. Take NAV-02 with a real store and chosen phone/trolley location source when available; use the labelled demo meanwhile. Continue REL-01 and device-contract tasks independently.
 5. Demonstrate each completed slice and update this roadmap in the same pull request.
 
 Owners and due dates are intentionally unassigned. Suggested work areas are frontend/accessibility, backend/data, map/routing and integration/QA; two people can share these responsibilities without working simultaneously on the same file.

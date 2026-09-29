@@ -1,8 +1,22 @@
-# SmartKart v2.2 — start here
+# SmartKart v2.3 — start here
 
-This is the latest editable source: the 3D/2D dashboard, same-tab navigation fix,
-private shopper accounts and lists, product administration, CSV import/export,
-and the current database migrations. Exported 27 September 2026 (India time).
+This release adds a shopper-first interface and position-based turn guidance.
+It retains the staff dashboard, private lists, product administration, CSV tools
+and existing database migrations. Prepared 28 September 2026.
+
+**Already running v2.2?** Apply the supplied v2.3 update package to a clean Git
+working tree using its `APPLY_UPDATE.md`. This update adds no dependencies or
+migrations. Keep your current installation and local database. Stop the running
+server before applying the patch, then restart it with:
+
+```sh
+node scripts/run-framework.mjs dev
+```
+
+Open `/shop`. Search, add products, select **Start shopping**, then expand
+**Demo walk & route options** to try moving turn instructions. Automatic phone
+positioning remains disabled until a real store map is calibrated and validated.
+Read [docs/live-navigation.md](docs/live-navigation.md) for details.
 
 ## Roadmap and shared development
 
@@ -13,7 +27,7 @@ create a private repository and invite your teammate; use
 
 ## Run your own copy
 
-1. Extract the ZIP and open the **SmartKart** folder in VS Code or another editor.
+1. Clone your repository, or extract a full source export, and open the folder containing `package.json` in your editor.
 2. Use Node.js **24.x**. The project's minimum is 22.13, but the included checks
    use modern Node TypeScript and SQLite support.
 3. Open a terminal in the folder containing `package.json`:
@@ -42,12 +56,12 @@ do not use the original starter's Bash installation helper on Windows.
 - The setup helper creates an ignored `.dev.vars` file with that local demo email
   in `SMARTKART_ADMIN_EMAILS`. The local account can use the dashboard and edit
   products. An existing `.dev.vars` file is preserved.
-- Open **Products** to edit products and locations, archive products, or import
+- In the staff **Store workspace**, open **Products** to edit products and locations, archive products, or import
   CSV data. Download the example CSV, select a file, validate it, review the
   changes, then confirm the import.
-- Open **My shopping lists** for named lists, quantities, repeat trips and the
+- Open **My lists** for named lists, quantities, repeat trips and the
   explicit guest-list copy option. Guest and member lists remain separate.
-- Sign out from **My account** to return to anonymous shopping. The portable
+- Sign out from **Account** to return to anonymous shopping. The portable
   development server supplies one mock identity; isolation of multiple accounts
   is covered by the automated checks.
 
@@ -64,7 +78,9 @@ existing records on repeat runs. The first request seeds 480 demo products.
 
 | Feature | Source |
 | --- | --- |
-| Main dashboard, navigation and shopping companion | `components/smartkart-app.tsx` |
+| Shared shell and staff dashboard | `components/smartkart-app.tsx` |
+| Shopper list, search and navigation views | `components/shopper-experience.tsx` |
+| Moving route, turns and position source | `lib/navigation.ts`, `hooks/use-navigation.ts`, `lib/store-location.json` |
 | Product editor and CSV review | `components/catalogue-view.tsx` |
 | Saved lists and quantities | `components/lists-view.tsx` |
 | Account and team screens | `components/account-views.tsx` |
@@ -76,7 +92,7 @@ existing records on repeat runs. The first request seeds 480 demo products.
 | 3D store, controls and fallback | `components/store-scene.ts`, `components/interactive-store.tsx`, `components/software-renderer.ts` |
 | 2D map and route algorithms | `components/store-map.tsx`, `lib/map.ts` |
 | Catalogue seed and attribution | `lib/catalogue.json`, `lib/catalogue-source.json` |
-| Design and responsive styles | `app/redesign.css`, `app/catalogue.css`, `app/accounts.css`, `app/globals.css` |
+| Design and responsive styles | `app/shopper.css`, `app/redesign.css`, `app/catalogue.css`, `app/accounts.css`, `app/globals.css` |
 
 The catalogue JSON is an initial seed. To change an already seeded local database,
 use the Products screen or CSV import. Editing the seed alone will not overwrite
@@ -87,6 +103,7 @@ saved product records. Preserve the native same-tab links when changing navigati
 ```sh
 npx --yes pnpm@11.25.0 exec tsc --noEmit --incremental false
 node scripts/check-map.mjs
+node scripts/check-navigation.mjs
 node scripts/check-accounts.mjs
 node scripts/check-catalogue-lists.mjs
 npm run build
@@ -114,9 +131,9 @@ the local demo email allowlist as your real administrator configuration.
 
 ## Demo boundaries
 
-The floor plan is synthetic; prices are demo references. Hardware, sensor signals
-and trolley positioning remain simulated. Real hosted sign-in and visual checks
-were not completed for this release. `docs/catalogue-and-lists.md` explains the
+The floor plan is synthetic; prices are demo references. Hardware and sensor signals remain simulated. Position sources are explicitly
+labelled; real indoor positioning is not enabled. Hosted real-account sign-in,
+desktop visual checks and actual-phone testing were not completed for this update. `docs/catalogue-and-lists.md` explains the
 implemented safeguards and remaining work.
 
 The supplied catalogue derives from a CC BY-NC-SA 4.0 dataset. Preserve attribution
